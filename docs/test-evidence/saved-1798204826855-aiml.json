@@ -1,0 +1,325 @@
+{
+  "final": {
+    "type": "result",
+    "calls": {
+      "anchor": 1,
+      "reader": 4,
+      "challenge": 2
+    },
+    "result": {
+      "id": "entresto-2230779c",
+      "status": "mismatch",
+      "slots": [
+        {
+          "id": "class-I",
+          "kind": "value",
+          "about": "Class I (%)"
+        },
+        {
+          "id": "class-II",
+          "kind": "value",
+          "about": "Class II (%)"
+        },
+        {
+          "id": "class-III",
+          "kind": "value",
+          "about": "Class III (%)"
+        },
+        {
+          "id": "class-IV",
+          "kind": "value",
+          "about": "Class IV (%)"
+        }
+      ],
+      "readings": [
+        {
+          "lang": "en",
+          "slot": "class-I",
+          "kind": "value",
+          "printed": "15.7",
+          "number": 15.7,
+          "unit": "%",
+          "quote": "15.7% of patients were NYHA/ROSS class I"
+        },
+        {
+          "lang": "en",
+          "slot": "class-II",
+          "kind": "value",
+          "printed": "69.3",
+          "number": 69.3,
+          "unit": "%",
+          "quote": "69.3% were class II"
+        },
+        {
+          "lang": "en",
+          "slot": "class-III",
+          "kind": "value",
+          "printed": "14.4",
+          "number": 14.4,
+          "unit": "%",
+          "quote": "14.4% were class III"
+        },
+        {
+          "lang": "en",
+          "slot": "class-IV",
+          "kind": "value",
+          "printed": "0.5",
+          "number": 0.5,
+          "unit": "%",
+          "quote": "0.5% were class IV"
+        },
+        {
+          "lang": "es",
+          "slot": "class-I",
+          "kind": "value",
+          "printed": "5,7",
+          "number": 5.7,
+          "unit": "%",
+          "quote": "5,7% de los pacientes era clase I"
+        },
+        {
+          "lang": "es",
+          "slot": "class-II",
+          "kind": "value",
+          "printed": "69,3",
+          "number": 69.3,
+          "unit": "%",
+          "quote": "69,3% era clase II"
+        },
+        {
+          "lang": "es",
+          "slot": "class-III",
+          "kind": "value",
+          "printed": "14,4",
+          "number": 14.4,
+          "unit": "%",
+          "quote": "14,4% era class III"
+        },
+        {
+          "lang": "es",
+          "slot": "class-IV",
+          "kind": "value",
+          "printed": "0,5",
+          "number": 0.5,
+          "unit": "%",
+          "quote": "0,5% era clase IV"
+        },
+        {
+          "lang": "fr",
+          "slot": "class-I",
+          "kind": "value",
+          "printed": "15,7",
+          "number": 15.7,
+          "unit": "%",
+          "quote": "15,7 % des patients étaient de classe NYHA/ROSS I"
+        },
+        {
+          "lang": "fr",
+          "slot": "class-II",
+          "kind": "value",
+          "printed": "69,3",
+          "number": 69.3,
+          "unit": "%",
+          "quote": "69,3 % étaient de classe II"
+        },
+        {
+          "lang": "fr",
+          "slot": "class-III",
+          "kind": "value",
+          "printed": "14,4",
+          "number": 14.4,
+          "unit": "%",
+          "quote": "14,4 % étaient de classe III"
+        },
+        {
+          "lang": "fr",
+          "slot": "class-IV",
+          "kind": "value",
+          "printed": "0,5",
+          "number": 0.5,
+          "unit": "%",
+          "quote": "0,5 % étaient de classe IV"
+        },
+        {
+          "lang": "it",
+          "slot": "class-I",
+          "kind": "value",
+          "printed": "15,7",
+          "number": 15.7,
+          "unit": "%",
+          "quote": "15,7% dei pazienti era di classe NYHA/ROSS I"
+        },
+        {
+          "lang": "it",
+          "slot": "class-II",
+          "kind": "value",
+          "printed": "69,3",
+          "number": 69.3,
+          "unit": "%",
+          "quote": "69,3% era di classe II"
+        },
+        {
+          "lang": "it",
+          "slot": "class-III",
+          "kind": "value",
+          "printed": "4,4",
+          "number": 4.4,
+          "unit": "%",
+          "quote": "il1 4,4% era di classe III"
+        },
+        {
+          "lang": "it",
+          "slot": "class-IV",
+          "kind": "value",
+          "printed": "0,5",
+          "number": 0.5,
+          "unit": "%",
+          "quote": "0,5% era di classe IV"
+        },
+        {
+          "lang": "pl",
+          "slot": "class-I",
+          "kind": "value",
+          "printed": "15,7",
+          "number": 15.7,
+          "unit": "%",
+          "quote": "15,7% pacjentów było w I klasie"
+        },
+        {
+          "lang": "pl",
+          "slot": "class-II",
+          "kind": "value",
+          "printed": "69,3",
+          "number": 69.3,
+          "unit": "%",
+          "quote": "69,3% pacjentów było w II klasie"
+        },
+        {
+          "lang": "pl",
+          "slot": "class-III",
+          "kind": "value",
+          "printed": "14,4",
+          "number": 14.4,
+          "unit": "%",
+          "quote": "14,4% pacjentów było w III klasie"
+        },
+        {
+          "lang": "pl",
+          "slot": "class-IV",
+          "kind": "value",
+          "printed": "0,5",
+          "number": 0.5,
+          "unit": "%",
+          "quote": "0,5% było w klasie IV"
+        }
+      ],
+      "dropped": [
+        {
+          "lang": "en",
+          "slot": "s3",
+          "kind": "value",
+          "printed": "14.4",
+          "quote": "14.4% of patients were class III",
+          "unit": "%",
+          "number": 14.4
+        },
+        {
+          "lang": "en",
+          "slot": "s4",
+          "kind": "value",
+          "printed": "0.5",
+          "quote": "0.5% of patients were class IV",
+          "unit": "%",
+          "number": 0.5
+        }
+      ],
+      "alarms": [
+        {
+          "slot": "class-I",
+          "about": "Class I (%)",
+          "majority": "15.7",
+          "majorityLang": "en",
+          "support": 4,
+          "lang": "es",
+          "printed": "5,7",
+          "kind": "outvoted",
+          "proof": "adds up to 89.9, against 99.9",
+          "challenge": {
+            "explained": false,
+            "reason": "none",
+            "quotes": [
+              "el 5,7% de los pacientes era clase I",
+              "15.7% of patients were NYHA/ROSS class I"
+            ]
+          },
+          "kept": true
+        },
+        {
+          "slot": "class-III",
+          "about": "Class III (%)",
+          "majority": "14.4",
+          "majorityLang": "en",
+          "support": 4,
+          "lang": "it",
+          "printed": "4,4",
+          "kind": "outvoted",
+          "proof": "adds up to 89.9, against 99.9",
+          "challenge": {
+            "explained": false,
+            "reason": "none",
+            "quotes": [
+              "il1 4,4% era di classe III",
+              "14.4% were class III"
+            ]
+          },
+          "kept": true
+        }
+      ],
+      "unclear": [],
+      "alignedByClass": true,
+      "unaccounted": [
+        "it"
+      ]
+    },
+    "ms": 7630,
+    "checkedAt": "2026-12-25T13:20:38.662Z",
+    "checkedByPerson": false
+  },
+  "source": [
+    {
+      "lang": "en",
+      "text": "At baseline, 15.7% of patients were NYHA/ROSS class I, 69.3% were class II, 14.4% were class III and 0.5% were class IV.",
+      "pages": [
+        16
+      ]
+    },
+    {
+      "lang": "es",
+      "text": "En basal, el 5,7% de los pacientes era clase I de NYHA/ROSS, 69,3% era clase II, 14,4% era class III y 0,5% era clase IV.",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "lang": "fr",
+      "text": "Au moment de l’inclusion, 15,7 % des patients étaient de classe NYHA/ROSS I, 69,3 % étaient de classe II, 14,4 % étaient de classe III et 0,5 % étaient de classe IV.",
+      "pages": [
+        18
+      ]
+    },
+    {
+      "lang": "it",
+      "text": "Al basale, il 15,7% dei pazienti era di classe NYHA/ROSS I, il 69,3% era di classe II, il1 4,4% era di classe III e lo 0,5% era di classe IV.",
+      "pages": [
+        17
+      ]
+    },
+    {
+      "lang": "pl",
+      "text": "W punkcie początkowym 15,7% pacjentów było w I klasie czynnościowej według NYHA/ROSS, 69,3% pacjentów było w II klasie czynnościowej, 14,4% pacjentów było w III klasie czynnościowej, a 0,5% było w klasie IV.",
+      "pages": [
+        17
+      ]
+    }
+  ]
+}

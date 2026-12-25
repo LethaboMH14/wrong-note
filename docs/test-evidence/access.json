@@ -1,0 +1,184 @@
+{
+  "metrics": [
+    {
+      "name": "start",
+      "w": 1280,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "result",
+      "w": 1280,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "hall",
+      "w": 1280,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "list",
+      "w": 1280,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "pdf",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "live",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "entresto",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "ozempic",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "eliquis",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "lixiana",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "jardiance",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "cialis",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "forxiga",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "keppra",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "lyrica",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "paxlovid",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "plavix",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "pradaxa",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "truvada",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "viagra",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "xarelto",
+      "w": 320,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    },
+    {
+      "name": "side",
+      "w": 844,
+      "overflow": 0,
+      "h1": 1,
+      "small": [],
+      "unlabelled": 0
+    }
+  ],
+  "failures": [],
+  "errors": [
+    "Failed to load resource: the server responded with a status of 503 (Service Unavailable)"
+  ]
+}

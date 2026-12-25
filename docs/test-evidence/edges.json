@@ -1,0 +1,12 @@
+{
+  "soundToggle": true,
+  "touchDrag": true,
+  "reset": true,
+  "blank": true,
+  "locked": true,
+  "duplicate": true,
+  "missingSection": true,
+  "oversize": true,
+  "escaped": true,
+  "posts": 0
+}

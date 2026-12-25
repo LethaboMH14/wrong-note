@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Wrong Note · System architecture",
+    "quality_profile": "showcase"
+  },
+  "components": [
+    {
+      "id": "browser",
+      "type": "frontend",
+      "label": "Proof sheet",
+      "sublabel": "Browser · Vite and TypeScript",
+      "pos": [
+        45,
+        230
+      ],
+      "size": [
+        208,
+        72
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "Check API",
+      "sublabel": "Vercel Node · request limits",
+      "pos": [
+        365,
+        230
+      ],
+      "size": [
+        208,
+        72
+      ]
+    },
+    {
+      "id": "engine",
+      "type": "backend",
+      "label": "Compare and validate",
+      "sublabel": "Exact quotes · values · units",
+      "pos": [
+        685,
+        230
+      ],
+      "size": [
+        208,
+        72
+      ]
+    },
+    {
+      "id": "models",
+      "type": "external",
+      "label": "AIML API",
+      "sublabel": "Reader and challenger",
+      "pos": [
+        1005,
+        230
+      ],
+      "size": [
+        208,
+        72
+      ]
+    },
+    {
+      "id": "pdf",
+      "type": "frontend",
+      "label": "Local PDF reader",
+      "sublabel": "PDF.js · selected passages",
+      "pos": [
+        45,
+        65
+      ],
+      "size": [
+        208,
+        72
+      ]
+    },
+    {
+      "id": "archive",
+      "type": "database",
+      "label": "Public archive",
+      "sublabel": "Saved passages and page images",
+      "pos": [
+        45,
+        395
+      ],
+      "size": [
+        208,
+        72
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "pdf",
+      "to": "browser",
+      "label": "Text preview",
+      "labelDy": 24
+    },
+    {
+      "from": "archive",
+      "to": "browser",
+      "label": "Saved evidence"
+    },
+    {
+      "from": "browser",
+      "to": "api",
+      "label": "POST /api/check"
+    },
+    {
+      "from": "api",
+      "to": "engine",
+      "label": "Scoped case"
+    },
+    {
+      "from": "engine",
+      "to": "models",
+      "label": "Structured tasks"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "emerald",
+      "title": "Browser",
+      "items": [
+        "Files are read locally. The reviewer chooses excerpts."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Server",
+      "items": [
+        "The key stays server-side. Status streams back to the browser."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Review",
+      "items": [
+        "Live comparisons await a human decision."
+      ]
+    }
+  ]
+}
