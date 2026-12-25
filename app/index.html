@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wrong Note: find the mistake in an official medicine text</title>
+<meta name="description" content="Compare numbers across languages in selected European medicine documents. Inspect the original pages and flag differences for human review.">
+<meta name="theme-color" content="#14100c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Wrong Note">
+<meta property="og:title" content="Something here is wrong. Find it.">
+<meta property="og:description" content="One official medicine text, five languages, and a number that does not match. Take the lamp and look for it.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23fbf9f5'/><text x='16' y='25' font-family='Georgia' font-size='28' font-weight='700' text-anchor='middle' fill='%23d9480a'>,</text></svg>">
+<link rel="preload" href="/fonts/BodoniModa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/SofiaSansExtraCondensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/data/medicines.json" as="fetch" type="application/json" crossorigin>
+<style>
+/* Keep the opening legible while the first module and archived passages load. */
+#view>.fail[role=status]{margin:0;min-height:100svh;padding:22vh 8vw;background:#f1ebdf;color:#1d1a16;font:clamp(32px,4vw,72px) Georgia,serif}
+</style>
+</head>
+<body>
+<a id="mark" href="#/">Wrong Note</a>
+<main id="view"><p role="status" class="fail">Lighting the table…</p></main>
+<p id="said" role="status" aria-live="polite"></p>
+<footer id="foot">
+  <section id="end" aria-labelledby="end-title" hidden></section>
+  <div id="small">
+    <p>Source: European Medicines Agency. We downloaded its official medicine texts on 24 December 2026. The agency has not reviewed or approved this site.</p>
+    <p>This checks printed text. Do not change your medicine because of it. Ask a pharmacist or doctor. <span id="scope">We compared the pieces of text we chose, not whole documents.</span></p>
+    <p>The table, lamp, hall are AI-made pictures. The medicine text and numbers are real.</p>
+  </div>
+</footer>
+<noscript><p class="fail">Wrong Note needs JavaScript to run.</p></noscript>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>

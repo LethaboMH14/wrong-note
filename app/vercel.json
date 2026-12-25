@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/check.ts": {
+      "maxDuration": 120,
+      "supportsCancellation": true,
+      "includeFiles": "public/data/medicines.json"
+    }
+  }
+}

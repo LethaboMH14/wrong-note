@@ -1,0 +1,27 @@
+{
+  "name": "wrong-note",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438",
+    "three": "^0.188.0",
+    "tone": "^15.1.22"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

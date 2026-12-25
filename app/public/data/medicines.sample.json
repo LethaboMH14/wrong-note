@@ -1,0 +1,6396 @@
+{
+ "source": "European Medicines Agency",
+ "medicines": [
+  {
+   "id": "entresto",
+   "name": "Entresto",
+   "what": "a heart failure medicine",
+   "languages": [
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pl"
+   ],
+   "passages": [
+    {
+     "id": "C11",
+     "medicine": "entresto",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        4
+       ],
+       "text": "After initiation, the dose should be increased following the recommended dose titration every 2-4 weeks."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        4
+       ],
+       "text": "Dopo aver iniziato, la dose deve essere aumentata seguendo la titolazione raccomandata della dose in Tabella 1 ogni 2-4 settimane."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        4
+       ],
+       "text": "Après initiation, la dose doit être augmentée en suivant les recommandations de titration toutes les 2 à 4 semaines."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        4
+       ],
+       "text": "Después del inicio, se debe incrementar la dosis siguiendo el escalado de dosis recomendado cada 2- 4 semanas."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        5
+       ],
+       "text": "Po rozpoczęciu leczenia dawkę należy zwiększać zgodnie z zalecanym schematem zwiększania dawki co 2-4 tygodnie."
+      }
+     ],
+     "section": "4.2"
+    },
+    {
+     "id": "C14",
+     "medicine": "entresto",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        16
+       ],
+       "text": "At baseline, 15.7% of patients were NYHA/ROSS class I, 69.3% were class II, 14.4% were class III and 0.5% were class IV."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        18
+       ],
+       "text": "En basal, el 5,7% de los pacientes era clase I de NYHA/ROSS, 69,3% era clase II, 14,4% era class III y 0,5% era clase IV."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        18
+       ],
+       "text": "Au moment de l’inclusion, 15,7 % des patients étaient de classe NYHA/ROSS I, 69,3 % étaient de classe II, 14,4 % étaient de classe III et 0,5 % étaient de classe IV."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        17
+       ],
+       "text": "Al basale, il 15,7% dei pazienti era di classe NYHA/ROSS I, il 69,3% era di classe II, il1 4,4% era di classe III e lo 0,5% era di classe IV."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        17
+       ],
+       "text": "W punkcie początkowym 15,7% pacjentów było w I klasie czynnościowej według NYHA/ROSS, 69,3% pacjentów było w II klasie czynnościowej, 14,4% pacjentów było w III klasie czynnościowej, a 0,5% było w klasie IV."
+      }
+     ],
+     "section": "5.1"
+    },
+    {
+     "id": "C19",
+     "medicine": "entresto",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        16
+       ],
+       "text": "The Mann-Whitney Odds of the global rank primary endpoint was 0.907 (95% CI 0.72, 1.14), numerically in favour of sacubitril/valsartan (see Table 4)."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        18
+       ],
+       "text": "Iloraz szans Manna-Whitneya dla pierwszorzędowego punktu końcowego opartego na uszeregowanej ocenie globalnej wyniósł 0,907 (95% CI 0,75, 1,14), liczbowo przemawiając na korzyść leczenia skojarzonego sakubitrylem/walsartanem (patrz Tabela 4)."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        18
+       ],
+       "text": "El Mann-Whitney Odds para el objetivo primario de rango global fue de 0,907 (95% CI 0,72, 1,14), numéricamente a favor de sacubitrilo/valsartán (ver Tabla 4)."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        17
+       ],
+       "text": "Il Mann-Whitney Odds dell’endpoint primario “global rank” era 0,907 (95% IC 0,72, 1,14), numericamente a favore di sacubitril/valsartan (vedere Tabella 4)."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        18
+       ],
+       "text": "L’Odds ratio de Mann-Whitney du critère d’évaluation principal de classement global était de 0,907 (intervalle de confiance à 95 %, 0,72-1,14), numériquement en faveur du sacubitril/valsartan (voir tableau 4)."
+      }
+     ],
+     "section": "5.1"
+    }
+   ],
+   "results": [
+    {
+     "id": "C11",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "minimum interval for recommended dose titration after initiation"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "maximum interval for recommended dose titration after initiation"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2",
+       "quote": "every 2-4 weeks.",
+       "unit": "weeks",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "4",
+       "quote": "every 2-4 weeks.",
+       "unit": "weeks",
+       "number": 4
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2",
+       "quote": "ogni 2-4 settimane.",
+       "unit": "weeks",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "4",
+       "quote": "ogni 2-4 settimane.",
+       "unit": "weeks",
+       "number": 4
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2",
+       "quote": "toutes les 2 à 4 semaines.",
+       "unit": "weeks",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "4",
+       "quote": "toutes les 2 à 4 semaines.",
+       "unit": "weeks",
+       "number": 4
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2",
+       "quote": "cada 2- 4 semanas.",
+       "unit": "weeks",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "4",
+       "quote": "2- 4 semanas.",
+       "unit": "weeks",
+       "number": 4
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2",
+       "quote": "co 2-4 tygodnie.",
+       "unit": "weeks",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "4",
+       "quote": "co 2-4 tygodnie.",
+       "unit": "weeks",
+       "number": 4
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C14",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned first"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "baseline NYHA/ROSS category designation linked to largest share"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned second"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "baseline NYHA/ROSS category designation linked to second-mentioned share"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned third"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "baseline NYHA/ROSS category designation linked to third-mentioned share"
+      },
+      {
+       "id": "s7",
+       "kind": "value",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned last"
+      },
+      {
+       "id": "s8",
+       "kind": "value",
+       "about": "baseline NYHA/ROSS category designation linked to smallest share"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15.7",
+       "quote": "15.7% of patients were NYHA/ROSS class I",
+       "unit": "%",
+       "number": 15.7
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "I",
+       "quote": "class I,",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "69.3",
+       "quote": "69.3% were class II",
+       "unit": "%",
+       "number": 69.3
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "II",
+       "quote": "class II,",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "14.4",
+       "quote": "14.4% were class III",
+       "unit": "%",
+       "number": 14.4
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "III",
+       "quote": "class III",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "en",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "0.5",
+       "quote": "0.5% were class IV",
+       "unit": "%",
+       "number": 0.5
+      },
+      {
+       "lang": "en",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "IV",
+       "quote": "class IV.",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "5,7",
+       "quote": "el 5,7% de los pacientes era clase I",
+       "unit": "%",
+       "number": 5.7
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3% era clase II",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "69,3",
+       "quote": "69,3% era clase II",
+       "unit": "%",
+       "number": 69.3
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3% era clase II",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "14,4",
+       "quote": "14,4% era class III",
+       "unit": "%",
+       "number": 14.4
+      },
+      {
+       "lang": "es",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "III",
+       "quote": "14,4% era class III",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "es",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "0,5% era clase IV",
+       "unit": "%",
+       "number": 0.5
+      },
+      {
+       "lang": "es",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "IV",
+       "quote": "0,5% era clase IV",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15,7",
+       "quote": "15,7 % des patients étaient de classe NYHA/ROSS I",
+       "unit": "%",
+       "number": 15.7
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3 % étaient de classe II",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "69,3",
+       "quote": "69,3 % étaient de classe II",
+       "unit": "%",
+       "number": 69.3
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3 % étaient de classe II",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "14,4",
+       "quote": "14,4 % étaient de classe III",
+       "unit": "%",
+       "number": 14.4
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "III",
+       "quote": "14,4 % étaient de classe III",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "fr",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "0,5 % étaient de classe IV",
+       "unit": "%",
+       "number": 0.5
+      },
+      {
+       "lang": "fr",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "IV",
+       "quote": "0,5 % étaient de classe IV",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15,7",
+       "quote": "il 15,7% dei pazienti era di classe NYHA/ROSS I",
+       "unit": "%",
+       "number": 15.7
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "II",
+       "quote": "il 69,3% era di classe II,",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "69,3",
+       "quote": "il 69,3% era di classe II",
+       "unit": "%",
+       "number": 69.3
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "II",
+       "quote": "il 69,3% era di classe II,",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "4,4",
+       "quote": "il1 4,4% era di classe III",
+       "unit": "%",
+       "number": 4.4
+      },
+      {
+       "lang": "it",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "III",
+       "quote": "era di classe III e lo 0,5%",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "it",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "lo 0,5% era di classe IV",
+       "unit": "%",
+       "number": 0.5
+      },
+      {
+       "lang": "it",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "IV",
+       "quote": "era di classe IV.",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15,7",
+       "quote": "15,7% pacjentów było w I klasie",
+       "unit": "%",
+       "number": 15.7
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3% pacjentów było w II klasie",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "69,3",
+       "quote": "69,3% pacjentów było w II klasie",
+       "unit": "%",
+       "number": 69.3
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "II",
+       "quote": "69,3% pacjentów było w II klasie",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "14,4",
+       "quote": "14,4% pacjentów było w III klasie",
+       "unit": "%",
+       "number": 14.4
+      },
+      {
+       "lang": "pl",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "III",
+       "quote": "14,4% pacjentów było w III klasie",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "a 0,5% było w klasie IV",
+       "unit": "%",
+       "number": 0.5
+      },
+      {
+       "lang": "pl",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "IV",
+       "quote": "a 0,5% było w klasie IV",
+       "unit": "",
+       "number": null
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "s1",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned first",
+       "majority": "15.7",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "es",
+       "printed": "5,7",
+       "kind": "outvoted",
+       "proof": "adds up to 89.9, against 99.9",
+       "challenge": {
+        "explained": false,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "5,7% de los pacientes era clase I",
+         "15.7% of patients were NYHA/ROSS class I"
+        ]
+       },
+       "kept": true
+      },
+      {
+       "slot": "s2",
+       "about": "baseline NYHA/ROSS category designation linked to largest share",
+       "majority": "II",
+       "majorityLang": "es",
+       "support": 3,
+       "lang": "en",
+       "printed": "I",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "not_comparable",
+        "quotes": [
+         "69.3% were class II",
+         "69,3% era clase II"
+        ]
+       },
+       "kept": false
+      },
+      {
+       "slot": "s2",
+       "about": "baseline NYHA/ROSS category designation linked to largest share",
+       "majority": "II",
+       "majorityLang": "es",
+       "support": 3,
+       "lang": "pl",
+       "printed": "II",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "69,3% pacjentów było w II klasie czynnościowej",
+         "69,3% era clase II"
+        ]
+       },
+       "kept": false
+      },
+      {
+       "slot": "s4",
+       "about": "baseline NYHA/ROSS category designation linked to second-mentioned share",
+       "majority": "II",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "pl",
+       "printed": "II",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "w II klasie",
+         "class II"
+        ]
+       },
+       "kept": false
+      },
+      {
+       "slot": "s5",
+       "about": "share of patients in baseline NYHA/ROSS category mentioned third",
+       "majority": "14.4",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "it",
+       "printed": "4,4",
+       "kind": "outvoted",
+       "proof": "adds up to 89.9, against 99.9",
+       "challenge": {
+        "explained": false,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "1 4,4%",
+         "14.4%"
+        ]
+       },
+       "kept": true
+      },
+      {
+       "slot": "s6",
+       "about": "baseline NYHA/ROSS category designation linked to third-mentioned share",
+       "majority": "III",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "pl",
+       "printed": "III",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "14,4% pacjentów było w III klasie czynnościowej",
+         "14.4% were class III"
+        ]
+       },
+       "kept": false
+      },
+      {
+       "slot": "s8",
+       "about": "baseline NYHA/ROSS category designation linked to smallest share",
+       "majority": "IV",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "pl",
+       "printed": "IV",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "0,5% było w klasie IV.",
+         "0.5% were class IV."
+        ]
+       },
+       "kept": false
+      }
+     ],
+     "unclear": []
+    },
+    {
+     "id": "C19",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "Mann-Whitney Odds of the global rank primary endpoint"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "confidence level of confidence interval"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "lower limit of confidence interval for Mann-Whitney Odds"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "upper limit of confidence interval for Mann-Whitney Odds"
+      },
+      {
+       "id": "s5",
+       "kind": "reference",
+       "about": "table cited for primary endpoint results"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "0.907",
+       "quote": "was 0.907 (95% CI",
+       "unit": "",
+       "number": 0.907
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "95",
+       "quote": "95% CI",
+       "unit": "%",
+       "number": 95
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "0.72",
+       "quote": "(95% CI 0.72, 1.14)",
+       "unit": "",
+       "number": 0.72
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "1.14",
+       "quote": "(95% CI 0.72, 1.14)",
+       "unit": "",
+       "number": 1.14
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "reference",
+       "printed": "Table 4",
+       "quote": "(see Table 4)",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "0,907",
+       "quote": "wyniósł 0,907 (95% CI",
+       "unit": "",
+       "number": 0.907
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "95",
+       "quote": "(95% CI 0,75, 1,14)",
+       "unit": "%",
+       "number": 95
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "0,75",
+       "quote": "(95% CI 0,75, 1,14)",
+       "unit": "",
+       "number": 0.75
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "1,14",
+       "quote": "(95% CI 0,75, 1,14)",
+       "unit": "",
+       "number": 1.14
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "reference",
+       "printed": "4",
+       "quote": "patrz Tabela 4",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "0,907",
+       "quote": "fue de 0,907 (95% CI",
+       "unit": "",
+       "number": 0.907
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "95",
+       "quote": "(95% CI 0,72, 1,14)",
+       "unit": "%",
+       "number": 95
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "0,72",
+       "quote": "(95% CI 0,72, 1,14)",
+       "unit": "",
+       "number": 0.72
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "1,14",
+       "quote": "(95% CI 0,72, 1,14)",
+       "unit": "",
+       "number": 1.14
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "reference",
+       "printed": "Tabla 4",
+       "quote": "(ver Tabla 4)",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "0,907",
+       "quote": "era 0,907 (95% IC",
+       "unit": "",
+       "number": 0.907
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "95",
+       "quote": "0,907 (95% IC 0,72, 1,14)",
+       "unit": "%",
+       "number": 95
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "0,72",
+       "quote": "95% IC 0,72, 1,14",
+       "unit": "",
+       "number": 0.72
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "1,14",
+       "quote": "95% IC 0,72, 1,14",
+       "unit": "",
+       "number": 1.14
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "reference",
+       "printed": "4",
+       "quote": "(vedere Tabella 4)",
+       "unit": "",
+       "number": 4
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "0,907",
+       "quote": "était de 0,907 (intervalle de confiance",
+       "unit": "",
+       "number": 0.907
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "95",
+       "quote": "intervalle de confiance à 95 %,",
+       "unit": "%",
+       "number": 95
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "0,72",
+       "quote": "95 %, 0,72-1,14)",
+       "unit": "",
+       "number": 0.72
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "1,14",
+       "quote": "0,72-1,14)",
+       "unit": "",
+       "number": 1.14
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "reference",
+       "printed": "4",
+       "quote": "(voir tableau 4)",
+       "unit": "",
+       "number": 4
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "s3",
+       "about": "lower limit of confidence interval for Mann-Whitney Odds",
+       "majority": "0.72",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "pl",
+       "printed": "0,75",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": false,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "0,75",
+         "0.72"
+        ]
+       },
+       "kept": true
+      }
+     ],
+     "unclear": []
+    }
+   ],
+   "findings": [
+    {
+     "id": "entresto-es-C14",
+     "caseId": "C14",
+     "lang": "es",
+     "printed": "5,7",
+     "majority": "15.7",
+     "says": "Spanish prints 5,7 where English prints 15.7",
+     "kind": "outvoted",
+     "proof": "adds up to 89.9, against 99.9",
+     "confirmedBy": null,
+     "pages": []
+    },
+    {
+     "id": "entresto-it-C14",
+     "caseId": "C14",
+     "lang": "it",
+     "printed": "4,4",
+     "majority": "14.4",
+     "says": "Italian prints 4,4 where English prints 14.4",
+     "kind": "outvoted",
+     "proof": "adds up to 89.9, against 99.9",
+     "confirmedBy": null,
+     "pages": []
+    },
+    {
+     "id": "entresto-pl-C19",
+     "caseId": "C19",
+     "lang": "pl",
+     "printed": "0,75",
+     "majority": "0.72",
+     "says": "Polish prints 0,75 where English prints 0.72",
+     "kind": "outvoted",
+     "confirmedBy": null,
+     "pages": []
+    }
+   ],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "ozempic",
+   "name": "Ozempic",
+   "what": "a diabetes medicine",
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pl"
+   ],
+   "passages": [
+    {
+     "id": "C18",
+     "medicine": "ozempic",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        24
+       ],
+       "text": "A significant and sustained reduction in body weight from baseline to week 104 was observed with semaglutide 0.5 mg and 1 mg vs placebo 0.5 mg and 1 mg, in addition to standard-of-care (-3.6 kg and -4.9 kg vs -0.7 kg and -0.5 kg , respectively) in SUSTAIN 6."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        24
+       ],
+       "text": "Si è osservata una riduzione significativa e prolungata del peso corporeo dal basale alla settimana 104 con semaglutide 0,5 mg e 1 mg rispetto a placebo 0,5 mg e 1 mg, in aggiunta allo standard di cura (rispettivamente -3,6 kg e -4,49 kg vs -0,7 kg e -0,5 kg) nello studio SUSTAIN 6."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        25
+       ],
+       "text": "Eine signifikante und anhaltende Reduktion des Körpergewichts zwischen Behandlungsbeginn und Woche 104 wurde für 0,5 mg bzw. 1 mg Semaglutid gegenüber 0,5 mg bzw. 1 mg Placebo, als Ergänzung zu einer Standardtherapie, in SUSTAIN 6 beobachtet (-3,6 kg bzw. -4,9 kg vs."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        25
+       ],
+       "text": "Se observó una reducción significativa y sostenida del peso corporal desde el inicio hasta la semana 104 con 0,5 mg y 1 mg de semaglutida frente a 0,5 mg y 1 mg de placebo, además del tratamiento estándar (-3,6 kg y -4,9 kg frente a -0,7 kg y -0,5 kg, respectivamente) en el ensayo SUSTAIN 6."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        25
+       ],
+       "text": "Une réduction significative et durable du poids corporel entre l’inclusion et la semaine 104 a été observée avec 0,5 mg et 1 mg de sémaglutide vs 0,5 mg et 1 mg de placebo, en association avec un traitement standard (-3,6 kg et -4,9 kg vs -0,7 kg et -0,5 kg, respectivement) dans l’étude SUSTAIN 6."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        26
+       ],
+       "text": "W badaniu SUSTAIN 6 zaobserwowano istotne i trwałe zmniejszenie masy ciała w okresie od początku badania do 104. tygodnia badania u pacjentów przyjmujących semaglutyd odpowiednio w dawce 0,5 mg i 1 mg w porównaniu z pacjentami przyjmującymi 0,5 mg i 1 mg placebo w połączeniu z leczeniem standardowym (odpowiednio -3,6 kg i -4,9 kg w porównaniu z -0,7 kg i -0,5 kg)."
+      }
+     ],
+     "section": "5.1"
+    }
+   ],
+   "results": [
+    {
+     "id": "C18",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "follow-up timepoint for body weight change from baseline"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "lower dose of semaglutide studied"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "higher dose of semaglutide studied"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "lower dose comparator in placebo arm"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "higher dose comparator in placebo arm"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "mean body weight change with lower semaglutide dose"
+      },
+      {
+       "id": "s7",
+       "kind": "value",
+       "about": "mean body weight change with higher semaglutide dose"
+      },
+      {
+       "id": "s8",
+       "kind": "value",
+       "about": "mean body weight change with lower placebo comparator"
+      },
+      {
+       "id": "s9",
+       "kind": "value",
+       "about": "mean body weight change with higher placebo comparator"
+      },
+      {
+       "id": "s10",
+       "kind": "identifier",
+       "about": "identifier: cardiovascular outcomes trial in which results were seen"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "to week 104 was observed",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0.5",
+       "quote": "with semaglutide 0.5 mg and 1 mg",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "semaglutide 0.5 mg and 1 mg vs placebo",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0.5",
+       "quote": "vs placebo 0.5 mg and 1 mg",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "vs placebo 0.5 mg and 1 mg, in addition",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3.6",
+       "quote": "(-3.6 kg and -4.9 kg vs -0.7 kg",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "en",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4.9",
+       "quote": "(-3.6 kg and -4.9 kg vs -0.7 kg",
+       "unit": "kg",
+       "number": -4.9
+      },
+      {
+       "lang": "en",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "-0.7",
+       "quote": "-4.9 kg vs -0.7 kg and -0.5 kg",
+       "unit": "kg",
+       "number": -0.7
+      },
+      {
+       "lang": "en",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "-0.5",
+       "quote": "vs -0.7 kg and -0.5 kg , respectively)",
+       "unit": "kg",
+       "number": -0.5
+      },
+      {
+       "lang": "en",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "respectively) in SUSTAIN 6.",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "alla settimana 104",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "con semaglutide 0,5 mg",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "e 1 mg rispetto",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "a placebo 0,5 mg",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "e 1 mg, in aggiunta",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "it",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3,6",
+       "quote": "rispettivamente -3,6 kg",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "it",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4,49",
+       "quote": "-3,6 kg e -4,49 kg",
+       "unit": "kg",
+       "number": -4.49
+      },
+      {
+       "lang": "it",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "-0,7",
+       "quote": "-4,49 kg vs -0,7 kg",
+       "unit": "kg",
+       "number": -0.7
+      },
+      {
+       "lang": "it",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "-0,5",
+       "quote": "-0,7 kg e -0,5 kg",
+       "unit": "kg",
+       "number": -0.5
+      },
+      {
+       "lang": "it",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "nello studio SUSTAIN 6",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "zwischen Behandlungsbeginn und Woche 104 wurde",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "wurde für 0,5 mg bzw.",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "0,5 mg bzw. 1 mg Semaglutid",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "gegenüber 0,5 mg bzw.",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "0,5 mg bzw. 1 mg Placebo",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3,6",
+       "quote": "beobachtet (-3,6 kg bzw.",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "de",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4,9",
+       "quote": "-3,6 kg bzw. -4,9 kg vs.",
+       "unit": "kg",
+       "number": -4.9
+      },
+      {
+       "lang": "de",
+       "slot": "s8",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s9",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "in SUSTAIN 6 beobachtet",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "hasta la semana 104",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "con 0,5 mg y 1 mg de semaglutida",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "con 0,5 mg y 1 mg de semaglutida",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "frente a 0,5 mg y 1 mg de placebo",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "frente a 0,5 mg y 1 mg de placebo",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3,6",
+       "quote": "(-3,6 kg y -4,9 kg frente a -0,7 kg y -0,5 kg",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "es",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4,9",
+       "quote": "(-3,6 kg y -4,9 kg frente a -0,7 kg y -0,5 kg",
+       "unit": "kg",
+       "number": -4.9
+      },
+      {
+       "lang": "es",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "-0,7",
+       "quote": "(-3,6 kg y -4,9 kg frente a -0,7 kg y -0,5 kg",
+       "unit": "kg",
+       "number": -0.7
+      },
+      {
+       "lang": "es",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "-0,5",
+       "quote": "(-3,6 kg y -4,9 kg frente a -0,7 kg y -0,5 kg",
+       "unit": "kg",
+       "number": -0.5
+      },
+      {
+       "lang": "es",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "en el ensayo SUSTAIN 6",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "entre l’inclusion et la semaine 104",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "avec 0,5 mg et 1 mg de sémaglutide",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "avec 0,5 mg et 1 mg de sémaglutide",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "vs 0,5 mg et 1 mg de placebo",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "vs 0,5 mg et 1 mg de placebo",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3,6",
+       "quote": "(-3,6 kg et -4,9 kg vs -0,7 kg et -0,5 kg, respectivement)",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "fr",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4,9",
+       "quote": "(-3,6 kg et -4,9 kg vs -0,7 kg et -0,5 kg, respectivement)",
+       "unit": "kg",
+       "number": -4.9
+      },
+      {
+       "lang": "fr",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "-0,7",
+       "quote": "(-3,6 kg et -4,9 kg vs -0,7 kg et -0,5 kg, respectivement)",
+       "unit": "kg",
+       "number": -0.7
+      },
+      {
+       "lang": "fr",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "-0,5",
+       "quote": "(-3,6 kg et -4,9 kg vs -0,7 kg et -0,5 kg, respectivement)",
+       "unit": "kg",
+       "number": -0.5
+      },
+      {
+       "lang": "fr",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "dans l’étude SUSTAIN 6.",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "104",
+       "quote": "do 104. tygodnia badania",
+       "unit": "weeks",
+       "number": 104
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "w dawce 0,5 mg i 1 mg",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "1",
+       "quote": "w dawce 0,5 mg i 1 mg",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "0,5",
+       "quote": "przyjmującymi 0,5 mg i 1 mg placebo",
+       "unit": "mg",
+       "number": 0.5
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1",
+       "quote": "przyjmującymi 0,5 mg i 1 mg placebo",
+       "unit": "mg",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "-3,6",
+       "quote": "odpowiednio -3,6 kg i -4,9 kg",
+       "unit": "kg",
+       "number": -3.6
+      },
+      {
+       "lang": "pl",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "-4,9",
+       "quote": "odpowiednio -3,6 kg i -4,9 kg",
+       "unit": "kg",
+       "number": -4.9
+      },
+      {
+       "lang": "pl",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "-0,7",
+       "quote": "w porównaniu z -0,7 kg i -0,5 kg",
+       "unit": "kg",
+       "number": -0.7
+      },
+      {
+       "lang": "pl",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "-0,5",
+       "quote": "w porównaniu z -0,7 kg i -0,5 kg",
+       "unit": "kg",
+       "number": -0.5
+      },
+      {
+       "lang": "pl",
+       "slot": "s10",
+       "kind": "identifier",
+       "printed": "SUSTAIN 6",
+       "quote": "W badaniu SUSTAIN 6 zaobserwowano",
+       "unit": "",
+       "number": null
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "s7",
+       "about": "mean body weight change with higher semaglutide dose",
+       "majority": "-4.9",
+       "majorityLang": "en",
+       "support": 5,
+       "lang": "it",
+       "printed": "-4,49",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": false,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "-4,49 kg",
+         "-4.9 kg"
+        ]
+       },
+       "kept": true
+      }
+     ],
+     "unclear": []
+    }
+   ],
+   "findings": [
+    {
+     "id": "ozempic-it-C18",
+     "caseId": "C18",
+     "lang": "it",
+     "printed": "-4,49",
+     "majority": "-4.9",
+     "says": "Italian prints -4,49 where English prints -4.9",
+     "kind": "outvoted",
+     "confirmedBy": null,
+     "pages": []
+    }
+   ],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "eliquis",
+   "name": "Eliquis",
+   "what": "a blood thinner",
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it",
+    "pl",
+    "pt"
+   ],
+   "passages": [
+    {
+     "id": "C01",
+     "medicine": "eliquis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        31
+       ],
+       "text": "Following oral administration of 10 mg of apixaban as 2 crushed 5 mg tablets suspended in 30 mL of water, exposure was comparable to exposure after oral administration of 2 whole 5 mg tablets."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        34
+       ],
+       "text": "Nach der Einnahme von 10 mg Apixaban in Form von zwei zerstoßenen und in 30 ml Wasser gelösten 5 mg Tabletten, war die Exposition vergleichbar mit derjenigen Exposition nach Einnahme von 2 ganzen 5 mg Tabletten."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        34
+       ],
+       "text": "Après administration orale de 10 mg d'apixaban sous forme de 2 comprimés de 5 mg écrasés et mis en suspension dans 30 ml d'eau, l'exposition était comparable à l'exposition après l'administration orale de 2 comprimés de 5 mg entiers."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        33
+       ],
+       "text": "Después de la administración oral de 10 mg de apixabán como 2 comprimidos triturados de 5 mg disueltos en 30 ml de agua, la exposición fue comparable a la exposición después de administración oral de 2 comprimidos completos de 5 mg."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        33
+       ],
+       "text": "Dopo somministrazione orale di 10 mg di apixaban come 2 compresse da 5 mg frantumate e sospese in 30 mL di acqua, l'esposizione è stata paragonabile a quella di una somministrazione orale di 2 compresse intere da 5 mg."
+      }
+     ],
+     "section": "5.2"
+    },
+    {
+     "id": "C05",
+     "medicine": "eliquis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        3
+       ],
+       "text": "10 mg 5 mg"
+      },
+      {
+       "lang": "pt",
+       "pages": [
+        3
+       ],
+       "text": "10 mg"
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        3
+       ],
+       "text": "10 mg"
+      },
+      {
+       "lang": "de",
+       "pages": [
+        3
+       ],
+       "text": "10 mg 5 mg"
+      },
+      {
+       "lang": "es",
+       "pages": [
+        3
+       ],
+       "text": "10 mg"
+      }
+     ],
+     "section": "4.2"
+    },
+    {
+     "id": "C09",
+     "medicine": "eliquis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        11
+       ],
+       "text": "Coadministration of apixaban with ketoconazole (400 mg once a day), a strong inhibitor of both CYP3A4 and P-gp, led to a 2-fold increase in mean apixaban AUC and a 1.6-fold increase in mean apixaban Cmax."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        13
+       ],
+       "text": "Jednoczesne podawanie apiksabanu z ketokonazolem (w dawce 400 mg raz na dobę), silnym inhibitorem CYP3A4 i P-gp, prowadziło do dwukrotnego zwiększenia średniego pola powierzchni pod krzywą (AUC) apiksabanu i 1,6-krotnego zwiększenia średniego maksymalnego stężenia (Cmax) apiksabanu."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        12
+       ],
+       "text": "L’administration concomitante d’apixaban et de kétoconazole (400 mg une fois par jour), un inhibiteur puissant du CYP3A4 et de la P-gp, a entraîné une augmentation de 2 fois la valeur moyenne de l’ASC et de 1,6 fois la valeur moyenne de la Cmax d'apixaban."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        12
+       ],
+       "text": "Die gleichzeitige Anwendung von Apixaban und Ketoconazol (400 mg einmal täglich), einem starken Inhibitor von sowohl CYP3A4 als auch P-gp, führte zu einer Erhöhung der mittleren AUC von Apixaban um das 2-Fache und der mittleren Cmax um das 1,6-Fache."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        12
+       ],
+       "text": "La administración concomitante de apixabán con ketoconazol (400 mg una vez al día), un inhibidor potente del CYP3A4 y de la P-gp, aumentó 2 veces el AUC medio de apixabán y aumentó 1,6 veces la Cmax media de apixabán."
+      }
+     ],
+     "section": "4.5"
+    },
+    {
+     "id": "C17",
+     "medicine": "eliquis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        9
+       ],
+       "text": "For the prevention of VTE in elective hip or knee replacement surgery (VTEp), the treatment of DVT, treatment of PE and prevention of recurrent DVT and PE (VTEt), apixaban is to be used with caution in patients with severe renal impairment (creatinine clearance 15-29 mL/min) (see sections 4.2 and 5.2)."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        11
+       ],
+       "text": "Należy zachować ostrożność podczas stosowania apiksabanu w zapobieganiu ŻChZZ po zabiegu chirurgicznym protezoplastyki stawu biodrowego lub kolanowego, leczeniu ZŻG, leczeniu ZP, zapobieganiu nawrotowej ZŻG i ZP u pacjentów z ciężkimi zaburzeniami czynności nerek (klirens kreatyniny 15-29 ml/min) (patrz punkty 4.4 i 5.2)."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        10
+       ],
+       "text": "Daher sollte Eliquis in der Prophylaxe von VTE nach elektiven Hüft- oder Kniegelenksersatzoperationen (VTEp), für die Behandlung von TVT, die Behandlung von LE sowie die Prophylaxe von rezidivierenden TVT und LE (VTEt) bei Patienten mit schwerer Nierenfunktionsstörung (Kreatinin-Clearance 15 - 29 ml/min) nur mit Vorsicht eingesetzt werden (siehe Abschnitte 4.2 und 5.2)."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        10
+       ],
+       "text": "Para la prevención del TEV en pacientes sometidos a cirugía electiva de cadera o rodilla, tratamiento de TVP, tratamiento de EP y prevención de recurrencias de TVP y EP, apixabán debe utilizarse con precaución en pacientes con insuficiencia renal grave (aclaramiento de creatinina de 15-29 ml/min) (ver las secciones 4.2 y 5.2)."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        10
+       ],
+       "text": "Pour la prévention des ETEV dans la chirurgie programmée pour une prothèse totale de hanche ou de genou (pETEV), le traitement de la TVP, le traitement de l’EP et la prévention de leur récidive (tETEV), apixaban devra être utilisé avec précaution chez les patients présentant une insuffisance rénale sévère (clairance de la créatinine de 15 à 29 mL/min) (voir rubriques 4.2 et 5.2)."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        10
+       ],
+       "text": "Apixaban deve essere usato con cautela, nei pazienti con compromissione renale severa (clearance della creatinina 15–29 mL/min), per la prevenzione del TEV nell'intervento chirurgico di sostituzione elettiva dell'anca o del ginocchio (pTEV), per il trattamento della TVP, per il trattamento della EP e la prevenzione delle recidive di TVP ed EP (tTEV) (vedere paragrafi 4.2 e 5.2)."
+      }
+     ],
+     "section": "4.4"
+    }
+   ],
+   "results": [
+    {
+     "id": "C01",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "dose of apixaban given as crushed tablets in water"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "count of crushed tablets suspended in water"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "strength of each crushed tablet"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "volume of water used for suspension"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "count of whole tablets used as comparator"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "strength of each whole comparator tablet"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "administration of 10 mg of apixaban",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "as 2 crushed 5 mg tablets",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2 crushed 5 mg tablets",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "30",
+       "quote": "suspended in 30 mL of water",
+       "unit": "mL",
+       "number": 30
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "2",
+       "quote": "oral administration of 2 whole 5 mg tablets",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2 whole 5 mg tablets",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "Nach der Einnahme von 10 mg Apixaban",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "zwei",
+       "quote": "zwei zerstoßenen und in 30 ml Wasser gelösten 5 mg Tabletten",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "5",
+       "quote": "in 30 ml Wasser gelösten 5 mg Tabletten",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "30",
+       "quote": "zerstoßenen und in 30 ml Wasser gelösten",
+       "unit": "ml",
+       "number": 30
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "2",
+       "quote": "nach Einnahme von 2 ganzen 5 mg Tabletten",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "5",
+       "quote": "von 2 ganzen 5 mg Tabletten",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "de 10 mg d'apixaban",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "de 2 comprimés de 5 mg écrasés",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "5",
+       "quote": "de 2 comprimés de 5 mg écrasés",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "30",
+       "quote": "dans 30 ml d'eau",
+       "unit": "ml",
+       "number": 30
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "2",
+       "quote": "de 2 comprimés de 5 mg entiers",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "5",
+       "quote": "de 2 comprimés de 5 mg entiers",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "de 10 mg de apixabán",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "como 2 comprimidos triturados",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "5",
+       "quote": "comprimidos triturados de 5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "30",
+       "quote": "disueltos en 30 ml de agua",
+       "unit": "ml",
+       "number": 30
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "2",
+       "quote": "de 2 comprimidos completos de 5 mg",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2 comprimidos completos de 5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg di apixaban",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "come 2 compresse da 5 mg frantumate",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2 compresse da 5 mg frantumate",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "30",
+       "quote": "sospese in 30 mL di acqua",
+       "unit": "mL",
+       "number": 30
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "2",
+       "quote": "2 compresse intere da 5 mg",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2 compresse intere da 5 mg",
+       "unit": "mg",
+       "number": 5
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C05",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "first mass mentioned in text"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "second mass mentioned in text"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "pt",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "pt",
+       "slot": "s2",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C09",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "daily dose of ketoconazole coadministered with apixaban"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "dosing frequency of ketoconazole per day"
+      },
+      {
+       "id": "s3",
+       "kind": "identifier",
+       "about": "identifier: cytochrome enzyme strongly inhibited by ketoconazole"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "rise in mean apixaban exposure with ketoconazole"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "rise in mean peak apixaban concentration with ketoconazole"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "400",
+       "quote": "(400 mg once a day)",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "once",
+       "quote": "(400 mg once a day)",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "strong inhibitor of both CYP3A4 and P-gp",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "a 2-fold increase in mean apixaban AUC",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1.6",
+       "quote": "a 1.6-fold increase in mean apixaban Cmax",
+       "unit": "fold",
+       "number": 1.6
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "400",
+       "quote": "z ketokonazolem (w dawce 400 mg raz na dobę)",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "raz",
+       "quote": "(w dawce 400 mg raz na dobę)",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "silnym inhibitorem CYP3A4 i P-gp",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "dwukrotnego",
+       "quote": "prowadziło do dwukrotnego zwiększenia średniego pola powierzchni pod krzywą (AUC)",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1,6",
+       "quote": "i 1,6-krotnego zwiększenia średniego maksymalnego stężenia (Cmax)",
+       "unit": "fold",
+       "number": 1.6
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "400",
+       "quote": "kétoconazole (400 mg une fois par jour)",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "une",
+       "quote": "400 mg une fois par jour",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "un inhibiteur puissant du CYP3A4 et de la P-gp",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "une augmentation de 2 fois la valeur moyenne de l’ASC",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1,6",
+       "quote": "et de 1,6 fois la valeur moyenne de la Cmax",
+       "unit": "fold",
+       "number": 1.6
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "400",
+       "quote": "Ketoconazol (400 mg einmal täglich)",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "einmal",
+       "quote": "(400 mg einmal täglich)",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "starken Inhibitor von sowohl CYP3A4 als auch P-gp",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "Erhöhung der mittleren AUC von Apixaban um das 2-Fache",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1,6",
+       "quote": "der mittleren Cmax um das 1,6-Fache",
+       "unit": "fold",
+       "number": 1.6
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "400",
+       "quote": "ketoconazol (400 mg una vez al día)",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "una",
+       "quote": "400 mg una vez al día",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "un inhibidor potente del CYP3A4 y de la P-gp",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "aumentó 2 veces el AUC medio de apixabán",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "1,6",
+       "quote": "aumentó 1,6 veces la Cmax media de apixabán",
+       "unit": "fold",
+       "number": 1.6
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C17",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "lower bound of creatinine clearance range defining severe renal impairment"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "upper bound of creatinine clearance range defining severe renal impairment"
+      },
+      {
+       "id": "s3",
+       "kind": "reference",
+       "about": "first cross-referenced section concerning use with severe renal impairment"
+      },
+      {
+       "id": "s4",
+       "kind": "reference",
+       "about": "second cross-referenced section concerning use with severe renal impairment"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "creatinine clearance 15-29 mL/min",
+       "unit": "mL/min",
+       "number": 15
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "creatinine clearance 15-29 mL/min",
+       "unit": "mL/min",
+       "number": 29
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "see sections 4.2 and 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "see sections 4.2 and 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "(klirens kreatyniny 15-29 ml/min)",
+       "unit": "ml/min",
+       "number": 15
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "(klirens kreatyniny 15-29 ml/min)",
+       "unit": "ml/min",
+       "number": 29
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "(patrz punkty 4.4 i 5.2)",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "(patrz punkty 4.4 i 5.2)",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "(Kreatinin-Clearance 15 - 29 ml/min)",
+       "unit": "ml/min",
+       "number": 15
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "(Kreatinin-Clearance 15 - 29 ml/min)",
+       "unit": "ml/min",
+       "number": 29
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "siehe Abschnitte 4.2 und 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "siehe Abschnitte 4.2 und 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "aclaramiento de creatinina de 15-29 ml/min",
+       "unit": "ml/min",
+       "number": 15
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "aclaramiento de creatinina de 15-29 ml/min",
+       "unit": "ml/min",
+       "number": 29
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "ver las secciones 4.2 y 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "ver las secciones 4.2 y 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "clairance de la créatinine de 15 à 29 mL/min",
+       "unit": "mL/min",
+       "number": 15
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "clairance de la créatinine de 15 à 29 mL/min",
+       "unit": "mL/min",
+       "number": 29
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "voir rubriques 4.2 et 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "voir rubriques 4.2 et 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "15",
+       "quote": "clearance della creatinina 15–29 mL/min",
+       "unit": "mL/min",
+       "number": 15
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "29",
+       "quote": "clearance della creatinina 15–29 mL/min",
+       "unit": "mL/min",
+       "number": 29
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "vedere paragrafi 4.2 e 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "vedere paragrafi 4.2 e 5.2",
+       "unit": "",
+       "number": 5.2
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "self-reference",
+       "about": "section reference",
+       "lang": "pl",
+       "printed": "4.4",
+       "majority": "4.2",
+       "majorityLang": "en",
+       "support": 5,
+       "kind": "self-reference",
+       "proof": "section 4.4 sends the reader to section 4.4",
+       "challenge": null,
+       "kept": true
+      }
+     ],
+     "unclear": []
+    }
+   ],
+   "findings": [
+    {
+     "id": "eliquis-pl-C17",
+     "caseId": "C17",
+     "lang": "pl",
+     "printed": "4.4",
+     "majority": "4.2",
+     "says": "Polish prints 4.4 where English prints 4.2",
+     "kind": "self-reference",
+     "proof": "section 4.4 sends the reader to section 4.4",
+     "confirmedBy": null,
+     "pages": []
+    }
+   ],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "lixiana",
+   "name": "Lixiana",
+   "what": "a blood thinner",
+   "languages": [
+    "de",
+    "en",
+    "fr",
+    "it",
+    "pl"
+   ],
+   "passages": [
+    {
+     "id": "C03",
+     "medicine": "lixiana",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        9
+       ],
+       "text": "Periodic hepatic monitoring is recommended for patients on edoxaban treatment beyond 1 year."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        10
+       ],
+       "text": "Für Patienten, die länger als ein Jahr mit Edoxaban behandelt werden, wird eine regelmäßige Überwachung der Leberfunktion empfohlen."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        9
+       ],
+       "text": "Il est recommandé de contrôler régulièrement la fonction hépatique chez les patients traités par edoxaban pendant plus d’un an."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        9
+       ],
+       "text": "Si raccomanda il monitoraggio periodico della funzionalità epatica nei pazienti in trattamento con edoxaban per oltre un anno."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        10
+       ],
+       "text": "Zaleca się okresowe kontrolowanie czynności wątroby u pacjentów stosujących edoksaban przez okres dłuższy niż 1 rok."
+      }
+     ],
+     "section": "4.4"
+    },
+    {
+     "id": "C04",
+     "medicine": "lixiana",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        11
+       ],
+       "text": "In clinical studies concomitant use of ASA (low dose ≤ 100 mg/day), other antiplatelet agents, and thienopyridines was permitted and resulted in approximately a 2-fold increase in major bleeding in comparison with no concomitant use, although to a similar extent in the edoxaban and warfarin groups (see section 4.4)."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        12
+       ],
+       "text": "Negli studi clinici, la co-somministrazione di ASA a basse dosi ( 100 mg/die), altri agenti antiaggreganti e tienopiridine era consentita e ha determinato un aumento di sanguinamento maggiore di due volte rispetto all’assenza di co-somministrazione, sebbene in misura simile nei gruppi edoxaban e warfarin (vedere paragrafo 4.4)."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        12
+       ],
+       "text": "Dans les études cliniques, l’administration concomitante d’AAS (à dose faible ≤ 100 mg/jour), d’autres AAP et de thiénopyridines était autorisée et a entraîné une augmentation des saignements majeurs d’environ 2 fois par rapport à l’absence de traitement concomitant, de manière comparable toutefois dans les groupes recevant l’edoxaban et la warfarine (voir rubrique 4.4)."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        12
+       ],
+       "text": "In klinischen Studien war die gleichzeitige Anwendung von ASS (niedrige Dosierung ≤ 100 mg/Tag), anderen Thrombozytenaggregationshemmern und Thienopyridinen erlaubt und führte im Vergleich zu Patienten ohne eine solche Komedikation zu einem etwa 2-fachen Anstieg schwerer Blutungen; allerdings war dieser Anstieg in der Edoxaban- und Warfarin-Gruppe vergleichbar (siehe Abschnitt 4.4)."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        12
+       ],
+       "text": "Podczas badań klinicznych jednoczesne stosowanie kwasu acetylosalicylowego (mała dawka ≤100 mg/dobę), innych leków przeciwpłytkowych oraz pochodnych tienopirydyny było dozwolone i prowadziło do około dwukrotnego zwiększenia częstości występowania ciężkich krwawień w porównaniu do braku stosowania wymienionych leków, jednak podobne zwiększenie częstości obserwowano zarówno w grupie otrzymującej edoksaban, jak i w grupie otrzymującej warfarynę (patrz punkt 4.4)."
+      }
+     ],
+     "section": "4.5"
+    },
+    {
+     "id": "C21",
+     "medicine": "lixiana",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        9
+       ],
+       "text": "Therefore edoxaban should be used with caution in this population (see sections 4.2 and 5.2)."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        10
+       ],
+       "text": "Dlatego należy zachować ostrożność podczas stosowania edoksabanu w tej grupie pacjentów (patrz punkty 4.4 oraz 5.2)."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        10
+       ],
+       "text": "Edoxaban sollte in dieser Patientengruppe deshalb mit Vorsicht angewandt werden (siehe Abschnitte 4.2 und 5.2)."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        9
+       ],
+       "text": "L’edoxaban doit donc être utilisé avec précaution dans cette population (voir rubriques 4.2 et 5.2)."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        9
+       ],
+       "text": "Pertanto, edoxaban deve essere utilizzato con cautela in questa popolazione (vedere paragrafi 4.2 e 5.2)."
+      }
+     ],
+     "section": "4.4"
+    }
+   ],
+   "results": [
+    {
+     "id": "C03",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "treatment duration threshold beyond whlch hepatlc monltorlng ls recommended"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "beyond 1 year",
+       "unit": "years",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "ein",
+       "quote": "länger als ein Jahr",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "un",
+       "quote": "pendant plus d’un an.",
+       "unit": "years",
+       "number": 1
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "un",
+       "quote": "per oltre un anno",
+       "unit": "years",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "dłuższy niż 1 rok",
+       "unit": "years",
+       "number": 1
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C04",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "threshold for low dose ASA concomitant use"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "approximate increase in major bleeding with concomitant antiplatelet use"
+      },
+      {
+       "id": "s3",
+       "kind": "reference",
+       "about": "cross-reference for bleeding risk with concomitant use"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "100",
+       "quote": "(low dose ≤ 100 mg/day)",
+       "unit": "mg/day",
+       "number": 100
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "approximately a 2-fold increase",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "(see section 4.4)",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "100",
+       "quote": "( 100 mg/die)",
+       "unit": "mg",
+       "number": 100
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "due",
+       "quote": "aumento di sanguinamento maggiore di due volte",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "(vedere paragrafo 4.4)",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "100",
+       "quote": "(à dose faible ≤ 100 mg/jour)",
+       "unit": "mg",
+       "number": 100
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "une augmentation des saignements majeurs d’environ 2 fois",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "(voir rubrique 4.4)",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "100",
+       "quote": "niedrige Dosierung ≤ 100 mg/Tag",
+       "unit": "mg",
+       "number": 100
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2",
+       "quote": "zu einem etwa 2-fachen Anstieg schwerer Blutungen",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "siehe Abschnitt 4.4",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "100",
+       "quote": "mała dawka ≤100 mg/dobę",
+       "unit": "mg",
+       "number": 100
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "dwukrotnego",
+       "quote": "prowadziło do około dwukrotnego zwiększenia częstości występowania ciężkich krwawień",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "(patrz punkt 4.4).",
+       "unit": "",
+       "number": 4.4
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C21",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "reference",
+       "about": "first SmPC section cross-reference cited for caution in this population"
+      },
+      {
+       "id": "s2",
+       "kind": "reference",
+       "about": "second SmPC section cross-reference cited for caution in this population"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "(see sections 4.2 and 5.2)",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "(see sections 4.2 and 5.2)",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "4.4",
+       "quote": "patrz punkty 4.4 oraz 5.2",
+       "unit": "",
+       "number": 4.4
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "patrz punkty 4.4 oraz 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "siehe Abschnitte 4.2 und 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "siehe Abschnitte 4.2 und 5.2",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "(voir rubriques 4.2 et 5.2)",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "(voir rubriques 4.2 et 5.2)",
+       "unit": "",
+       "number": 5.2
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "4.2",
+       "quote": "vedere paragrafi 4.2 e 5.2",
+       "unit": "",
+       "number": 4.2
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "5.2",
+       "quote": "vedere paragrafi 4.2 e 5.2",
+       "unit": "",
+       "number": 5.2
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "self-reference",
+       "about": "section reference",
+       "lang": "pl",
+       "printed": "4.4",
+       "majority": "4.2",
+       "majorityLang": "en",
+       "support": 4,
+       "kind": "self-reference",
+       "proof": "section 4.4 sends the reader to section 4.4",
+       "challenge": null,
+       "kept": true
+      }
+     ],
+     "unclear": []
+    }
+   ],
+   "findings": [
+    {
+     "id": "lixiana-pl-C21",
+     "caseId": "C21",
+     "lang": "pl",
+     "printed": "4.4",
+     "majority": "4.2",
+     "says": "Polish prints 4.4 where English prints 4.2",
+     "kind": "self-reference",
+     "proof": "section 4.4 sends the reader to section 4.4",
+     "confirmedBy": null,
+     "pages": []
+    }
+   ],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "jardiance",
+   "name": "Jardiance",
+   "what": "a diabetes medicine",
+   "languages": [
+    "de",
+    "en",
+    "fr",
+    "it",
+    "pl"
+   ],
+   "passages": [
+    {
+     "id": "C06",
+     "medicine": "jardiance",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        3
+       ],
+       "text": "No data are available for children with eGFR < 60 mL/min/1.73 m2 and children below 10 years of age."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        4
+       ],
+       "text": "Dane dotyczące dzieci z eGFR < 60 ml/min/1,73 m² i dzieci w wieku poniżej 10 lat nie są dostępne."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        4
+       ],
+       "text": "Aucune donnée n’est disponible chez les enfants qui présentent un DFGe < 60 mL/min/1,73 m² et chez les enfants âgés de moins de 10 ans."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        4
+       ],
+       "text": "Es liegen keine Daten für Kinder mit einer eGFR < 60 ml/min/1,73 m2 und Kinder unter 10 Jahren vor."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        4
+       ],
+       "text": "Non ci sono dati disponibili nei bambini con eGFR < 60 mL/min/1,73 m² e nei bambini di età inferiore a 10 anni."
+      }
+     ],
+     "section": "4.2"
+    },
+    {
+     "id": "C07",
+     "medicine": "jardiance",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        7
+       ],
+       "text": "Inhibition of OATP1B1/1B3 transporters by co-administration with rifampicin resulted in a 75% increase in Cmax and a 35% increase in AUC of empagliflozin."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        8
+       ],
+       "text": "Zahamowanie transporterów OATP1B1/1B przez jednoczesne podawanie ryfampicyny spowodowało zwiększenie Cmax o 75% i AUC empagliflozyny o 35%."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        8
+       ],
+       "text": "L’inhibition des transporteurs OATP1B1/1B3 par l’administration concomitante de rifampicine a entraîné une augmentation de 75 % de la Cmax et une augmentation de 35 % de l’ASC de l’empagliflozine."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        8
+       ],
+       "text": "Die Hemmung von OATP1B1/1B3-Transportern durch gleichzeitige Anwendung von Rifampicin führte zu einem Anstieg der Cmax von Empagliflozin um 75 % und zu einem Anstieg der AUC von Empagliflozin um 35 %."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        8
+       ],
+       "text": "L’inibizione dei trasportatori OATP1B1/1B3 tramite somministrazione concomitante con rifampicina ha causato un aumento della Cmax di empagliflozin pari al 75% e un aumento dell’AUC di empagliflozin pari al 35%."
+      }
+     ],
+     "section": "4.5"
+    },
+    {
+     "id": "C08",
+     "medicine": "jardiance",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        34
+       ],
+       "text": "Paediatric population A paediatric phase 1 study examined the pharmacokinetics and pharmacodynamics of empagliflozin (5 mg, 10 mg and 25 mg) in children and adolescents ≥ 10 to < 18 years of age with type 2 diabetes mellitus."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        37
+       ],
+       "text": "Population pédiatrique Une étude pédiatrique de phase I a évalué la pharmacocinétique et la pharmacodynamie de l’empagliflozine (5 mg, 10 mg et 25 mg) chez les enfants et les adolescents âgés de ≥ 10 à < 18 ans et présentant un diabète de type 2."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        37
+       ],
+       "text": "Kinder und Jugendliche In einer pädiatrischen Studie der Phase 1 wurden die Pharmakokinetik und die Pharmakodynamik von Empagliflozin (5 mg, 10 mg und 25 mg) bei Kindern und Jugendlichen im Alter von ≥ 10 bis < 18 Jahren mit Typ-2-Diabetes mellitus untersucht."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        37
+       ],
+       "text": "Popolazione pediatrica Uno studio pediatrico di fase 1 ha esaminato la farmacocinetica e la farmacodinamica di empagliflozin (5 mg, 10 mg e 25 mg) in bambini e adolescenti da ≥ 10 a < 18 anni di età con diabete mellito di tipo 2."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        38
+       ],
+       "text": "Dzieci i młodzież W pediatrycznym badaniu fazy 1 badano farmakokinetykę i farmakodynamikę empagliflozyny (5 mg, 10 mg i 25 mg) u dzieci i młodzieży w wieku od ≥ 10 do < 18 lat z cukrzycą typu 2."
+      }
+     ],
+     "section": "5.2"
+    }
+   ],
+   "results": [
+    {
+     "id": "C06",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "eGFR threshold below which no pediatric data are available"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "reference body surface area denominator used for eGFR normalization"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "age limit below which no pediatric data are available"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "60",
+       "quote": "eGFR < 60 mL/min/1.73 m2",
+       "unit": "mL/min/1.73 m2",
+       "number": 60
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1.73",
+       "quote": "60 mL/min/1.73 m2",
+       "unit": "m2",
+       "number": 1.73
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "children below 10 years of age",
+       "unit": "years",
+       "number": 10
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "60",
+       "quote": "eGFR < 60 ml/min/1,73 m²",
+       "unit": "",
+       "number": 60
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1,73",
+       "quote": "60 ml/min/1,73 m²",
+       "unit": "",
+       "number": 1.73
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "poniżej 10 lat",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "60",
+       "quote": "DFGe < 60 mL/min/1,73 m²",
+       "unit": "mL/min/1.73m2",
+       "number": 60
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1,73",
+       "quote": "60 mL/min/1,73 m²",
+       "unit": "m2",
+       "number": 1.73
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "âgés de moins de 10 ans",
+       "unit": "years",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "60",
+       "quote": "eGFR < 60 ml/min/1,73 m2",
+       "unit": "",
+       "number": 60
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1,73",
+       "quote": "60 ml/min/1,73 m2",
+       "unit": "",
+       "number": 1.73
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "Kinder unter 10 Jahren",
+       "unit": "years",
+       "number": 10
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "60",
+       "quote": "eGFR < 60 mL/min/1,73 m²",
+       "unit": "mL/min/1.73 m2",
+       "number": 60
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1,73",
+       "quote": "1,73 m²",
+       "unit": "m2",
+       "number": 1.73
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "inferiore a 10 anni",
+       "unit": "years",
+       "number": 10
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C07",
+     "status": "mismatch",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "identifier",
+       "about": "identifier: transporters inhibited by co-administration with rifampicin"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "increase in Cmax of empagliflozin with rifampicin co-administration"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "increase in AUC of empagliflozin with rifampicin co-administration"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "OATP1B1/1B3",
+       "quote": "Inhibition of OATP1B1/1B3 transporters",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "75",
+       "quote": "a 75% increase in Cmax",
+       "unit": "%",
+       "number": 75
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "35",
+       "quote": "a 35% increase in AUC",
+       "unit": "%",
+       "number": 35
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "OATP1B1/1B",
+       "quote": "Zahamowanie transporterów OATP1B1/1B przez jednoczesne podawanie ryfampicyny",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "75",
+       "quote": "zwiększenie Cmax o 75%",
+       "unit": "%",
+       "number": 75
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "35",
+       "quote": "AUC empagliflozyny o 35%",
+       "unit": "%",
+       "number": 35
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "OATP1B1/1B3",
+       "quote": "L’inhibition des transporteurs OATP1B1/1B3 par l’administration concomitante",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "75",
+       "quote": "une augmentation de 75 % de la Cmax",
+       "unit": "%",
+       "number": 75
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "35",
+       "quote": "une augmentation de 35 % de l’ASC",
+       "unit": "%",
+       "number": 35
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "OATP1B1/1B3",
+       "quote": "Hemmung von OATP1B1/1B3-Transportern",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "75",
+       "quote": "Anstieg der Cmax von Empagliflozin um 75 %",
+       "unit": "%",
+       "number": 75
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "35",
+       "quote": "Anstieg der AUC von Empagliflozin um 35 %",
+       "unit": "%",
+       "number": 35
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "OATP1B1/1B3",
+       "quote": "L’inibizione dei trasportatori OATP1B1/1B3 tramite somministrazione concomitante",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "75",
+       "quote": "un aumento della Cmax di empagliflozin pari al 75%",
+       "unit": "%",
+       "number": 75
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "35",
+       "quote": "un aumento dell’AUC di empagliflozin pari al 35%",
+       "unit": "%",
+       "number": 35
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "s1",
+       "about": "identifier: transporters inhibited by co-administration with rifampicin",
+       "majority": "OATP1B1/1B3",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "pl",
+       "printed": "OATP1B1/1B",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": false,
+        "reason": "cut_or_missing_text",
+        "quotes": [
+         "OATP1B1/1B",
+         "OATP1B1/1B3"
+        ]
+       },
+       "kept": true
+      }
+     ],
+     "unclear": []
+    },
+    {
+     "id": "C08",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "study phase examined in paediatric trial"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "lowest empagliflozin dose studied"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "middle empagliflozin dose studied"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "highest empagliflozin dose studied"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "lower age limit for children and adolescents included"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "upper age limit for children and adolescents included"
+      },
+      {
+       "id": "s7",
+       "kind": "value",
+       "about": "diabetes mellitus type in studied population"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "paediatric phase 1 study",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "(5 mg,",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg and",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "25",
+       "quote": "and 25 mg)",
+       "unit": "mg",
+       "number": 25
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "10",
+       "quote": "≥ 10 to < 18 years",
+       "unit": "years",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "18",
+       "quote": "< 18 years of age",
+       "unit": "years",
+       "number": 18
+      },
+      {
+       "lang": "en",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2",
+       "quote": "type 2 diabetes mellitus",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "I",
+       "quote": "de phase I a évalué",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "(5 mg,",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "5 mg, 10 mg et",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "25",
+       "quote": "10 mg et 25 mg)",
+       "unit": "mg",
+       "number": 25
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "10",
+       "quote": "âgés de ≥ 10 à < 18 ans",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "18",
+       "quote": "âgés de ≥ 10 à < 18 ans",
+       "unit": "",
+       "number": 18
+      },
+      {
+       "lang": "fr",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2",
+       "quote": "diabète de type 2.",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "Studie der Phase 1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "(5 mg, 10 mg und 25 mg)",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "(5 mg, 10 mg und 25 mg)",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "25",
+       "quote": "(5 mg, 10 mg und 25 mg)",
+       "unit": "mg",
+       "number": 25
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "10",
+       "quote": "im Alter von ≥ 10 bis < 18 Jahren",
+       "unit": "years",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "18",
+       "quote": "im Alter von ≥ 10 bis < 18 Jahren",
+       "unit": "years",
+       "number": 18
+      },
+      {
+       "lang": "de",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2",
+       "quote": "mit Typ-2-Diabetes mellitus",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "studio pediatrico di fase 1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "25",
+       "quote": "25 mg",
+       "unit": "mg",
+       "number": 25
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "10",
+       "quote": "da ≥ 10 a < 18 anni",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "it",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "18",
+       "quote": "da ≥ 10 a < 18 anni",
+       "unit": "",
+       "number": 18
+      },
+      {
+       "lang": "it",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2",
+       "quote": "diabete mellito di tipo 2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "1",
+       "quote": "badaniu fazy 1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "5 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "25",
+       "quote": "25 mg",
+       "unit": "mg",
+       "number": 25
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "10",
+       "quote": "od ≥ 10",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "pl",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "18",
+       "quote": "do < 18 lat",
+       "unit": "",
+       "number": 18
+      },
+      {
+       "lang": "pl",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2",
+       "quote": "cukrzycą typu 2",
+       "unit": "",
+       "number": 2
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    }
+   ],
+   "findings": [
+    {
+     "id": "jardiance-pl-C07",
+     "caseId": "C07",
+     "lang": "pl",
+     "printed": "OATP1B1/1B",
+     "majority": "OATP1B1/1B3",
+     "says": "Polish prints OATP1B1/1B where English prints OATP1B1/1B3",
+     "kind": "outvoted",
+     "confirmedBy": null,
+     "pages": []
+    }
+   ],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "lyrica",
+   "name": "Lyrica",
+   "what": "a nerve pain and epilepsy medicine",
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "it"
+   ],
+   "passages": [
+    {
+     "id": "C02",
+     "medicine": "lyrica",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        12
+       ],
+       "text": "In clinical trials up to 12 weeks for both peripheral and central neuropathic pain, a reduction in pain was seen by Week 1 and was maintained throughout the treatment period."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        13
+       ],
+       "text": "En ensayos clínicos de hasta 12 semanas de duración para dolor neuropático periférico y central, se observó una reducción del dolor a la primera semana de tratamiento y se mantuvo a lo largo del periodo de tratamiento."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        14
+       ],
+       "text": "Dans des essais cliniques allant jusqu’à 12 semaines sur les douleurs neuropathiques périphériques et centrales, une diminution de la douleur a été observée dès la première semaine et s’est maintenue tout au long de la période de traitement."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        13
+       ],
+       "text": "In klinischen Studien über bis zu 12 Wochen wurde sowohl bei peripheren als auch zentralen neuropathischen Schmerzen eine Schmerzverringerung innerhalb der 1. Woche festgestellt und blieb während der gesamten Behandlungsperiode erhalten."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        13
+       ],
+       "text": "Negli studi clinici fino a 12 settimane su entrambi, dolore neuropatico periferico e centrale, è stata osservata una riduzione del dolore dopo una settimana di trattamento e tale riduzione si è mantenuta per tutta la durata del trattamento."
+      }
+     ],
+     "section": "5.1"
+    },
+    {
+     "id": "C10",
+     "medicine": "lyrica",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        12
+       ],
+       "text": "Pregabalin has been studied in 10 controlled clinical trials of up to 13 weeks with twice a day dosing (BID) and up to 8 weeks with three times a day (TID) dosing."
+      },
+      {
+       "lang": "it",
+       "pages": [
+        13
+       ],
+       "text": "Pregabalin è stato studiato in 10 studi clinici controllati, nei quali è stato somministrato 2 volte al giorno (BID) per un periodo fino a 13 settimane e 3 volte al giorno (TID) per un periodo fino a 8 settimane."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        13
+       ],
+       "text": "La prégabaline a été étudiée au cours de 10 essais cliniques contrôlés à raison de 2 prises par jour (BID) pendant 13 semaines au maximum et de 3 prises par jour (TID) pendant 8 semaines au maximum."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        13
+       ],
+       "text": "Pregabalin wurde in 10 kontrollierten klinischen Studien untersucht, bei zweimal täglicher Gabe bis zu 13 Wochen und bei dreimal täglicher Gabe bis zu 8 Wochen."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        13
+       ],
+       "text": "La pregabalina se ha estudiado en 10 ensayos clínicos controlados con una duración de hasta 13 semanas y dos administraciones al día (DVD) y con una duración de hasta 8 semanas y tres administraciones al día (TVD)."
+      }
+     ],
+     "section": "5.1"
+    }
+   ],
+   "results": [
+    {
+     "id": "C02",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "maximum duration of clinical trials for peripheral and central neuropathic pain"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "time point of initial observed pain reduction"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "12",
+       "quote": "up to 12 weeks",
+       "unit": "weeks",
+       "number": 12
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1",
+       "quote": "by Week 1",
+       "unit": "weeks",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "12",
+       "quote": "hasta 12 semanas de duración",
+       "unit": "weeks",
+       "number": 12
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "primera",
+       "quote": "reducción del dolor a la primera semana",
+       "unit": "weeks",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "12",
+       "quote": "allant jusqu’à 12 semaines",
+       "unit": "weeks",
+       "number": 12
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "première",
+       "quote": "dès la première semaine",
+       "unit": "weeks",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "12",
+       "quote": "bis zu 12 Wochen",
+       "unit": "weeks",
+       "number": 12
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "1",
+       "quote": "innerhalb der 1. Woche",
+       "unit": "weeks",
+       "number": 1
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "12",
+       "quote": "fino a 12 settimane",
+       "unit": "weeks",
+       "number": 12
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "una",
+       "quote": "dopo una settimana",
+       "unit": "weeks",
+       "number": 1
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C10",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "number of controlled clinical trials in which pregabalin was studied"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "maximum duration of BID dosing in controlled clinical trials"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "daily administration frequency for BID dosing"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "maximum duration of TID dosing in controlled clinical trials"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "daily administration frequency for TID dosing"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "studied in 10 controlled clinical trials",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "13",
+       "quote": "up to 13 weeks with twice a day dosing",
+       "unit": "weeks",
+       "number": 13
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "twice",
+       "quote": "twice a day dosing (BID)",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "8",
+       "quote": "up to 8 weeks with three times a day",
+       "unit": "weeks",
+       "number": 8
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "three",
+       "quote": "three times a day (TID)",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "it",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "studiato in 10 studi clinici controllati",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "it",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "13",
+       "quote": "2 volte al giorno (BID) per un periodo fino a 13 settimane",
+       "unit": "weeks",
+       "number": 13
+      },
+      {
+       "lang": "it",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2",
+       "quote": "somministrato 2 volte al giorno (BID)",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "it",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "8",
+       "quote": "3 volte al giorno (TID) per un periodo fino a 8 settimane",
+       "unit": "weeks",
+       "number": 8
+      },
+      {
+       "lang": "it",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "3",
+       "quote": "3 volte al giorno (TID)",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "au cours de 10 essais cliniques contrôlés",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "13",
+       "quote": "2 prises par jour (BID) pendant 13 semaines au maximum",
+       "unit": "weeks",
+       "number": 13
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2",
+       "quote": "à raison de 2 prises par jour (BID)",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "8",
+       "quote": "3 prises par jour (TID) pendant 8 semaines au maximum",
+       "unit": "weeks",
+       "number": 8
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "3",
+       "quote": "de 3 prises par jour (TID)",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "in 10 kontrollierten klinischen Studien untersucht",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "13",
+       "quote": "bei zweimal täglicher Gabe bis zu 13 Wochen",
+       "unit": "weeks",
+       "number": 13
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "zweimal",
+       "quote": "bei zweimal täglicher Gabe",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "8",
+       "quote": "bei dreimal täglicher Gabe bis zu 8 Wochen",
+       "unit": "weeks",
+       "number": 8
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "dreimal",
+       "quote": "bei dreimal täglicher Gabe",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "10",
+       "quote": "estudiado en 10 ensayos clínicos controlados",
+       "unit": "",
+       "number": 10
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "13",
+       "quote": "duración de hasta 13 semanas",
+       "unit": "weeks",
+       "number": 13
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "dos",
+       "quote": "dos administraciones al día (DVD)",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "8",
+       "quote": "duración de hasta 8 semanas",
+       "unit": "weeks",
+       "number": 8
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "tres",
+       "quote": "tres administraciones al día (TVD)",
+       "unit": "",
+       "number": 3
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    }
+   ],
+   "findings": [],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "pradaxa",
+   "name": "Pradaxa",
+   "what": "a blood thinner",
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "pl",
+    "pt"
+   ],
+   "passages": [
+    {
+     "id": "C13",
+     "medicine": "pradaxa",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        5
+       ],
+       "text": "From 6 hours prior to the next scheduled dose onwards, the missed dose should be omitted."
+      },
+      {
+       "lang": "pt",
+       "pages": [
+        6
+       ],
+       "text": "Após esse período, a dose esquecida deve ser omitida."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        6
+       ],
+       "text": "Dans les 6 heures précédant le moment d’administration de la prochaine dose, ne pas rattraper la dose oubliée."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        6
+       ],
+       "text": "Wenn die Zeitspanne vor der nächsten vorgesehenen Dosis kürzer als 6 Stunden ist, sollte die vergessene Dosis nicht mehr eingenommen werden."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        6
+       ],
+       "text": "A partir de 6 horas antes de la próxima dosis programada, se debe omitir la dosis olvidada."
+      }
+     ],
+     "section": "4.2"
+    },
+    {
+     "id": "C16",
+     "medicine": "pradaxa",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        11
+       ],
+       "text": "Ketoconazole increased total dabigatran AUC0-∞ and Cmax values by 2.38-fold and 2.35-fold, respectively, after a single oral dose of 400 mg, and by 2.53-fold and 2.49-fold, respectively, after multiple oral dosing of 400 mg ketoconazole once daily."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        12
+       ],
+       "text": "Nach einer oralen Einzeldosis von 400 mg Ketoconazol waren die Gesamt- AUC0-∞- und Cmax-Werte von Dabigatran um das 2,38fache bzw. das 2,35fache erhöht. Nach mehrfacher oraler Anwendung von einmal täglich 400 mg Ketoconazol waren die Gesamt-AUC0-∞- und Cmax-Werte von Dabigatran um das 2,53fache bzw. das 2,49fache erhöht."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        12
+       ],
+       "text": "Le kétoconazole a augmenté les valeurs totales de l’ASC0-∞ et de la Cmax du dabigatran respectivement de 2,38 fois et de 2,35 fois après une dose orale unique de 400 mg, et respectivement de 2,53 fois et 2,49 fois après des doses orales multiples de 400 mg de kétoconazole, une fois par jour."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        12
+       ],
+       "text": "Ketoconazol aumentó los valores totales del AUC0-∞ y la Cmax de dabigatrán en 2,38 veces y 2,35 veces, respectivamente, tras una dosis oral única de 400 mg, y en 2,53 veces y 2,49 veces, respectivamente, tras dosis orales múltiples de 400 mg de ketoconazol una vez al día."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        12,
+        13
+       ],
+       "text": "Ketokonazol zwiększał całkowite wartości AUC0-∞ i Cmax dabigatranu odpowiednio o 2,38 razy i 2,35 razy po podaniu doustnej jednorazowej dawki 400 mg oraz odpowiednio o 2,53 razy i 2,49 razy po doustnym podaniu wielokrotnym 400 mg ketokonazolu raz na dobę. Dronedaron"
+      }
+     ],
+     "section": "4.5"
+    }
+   ],
+   "results": [
+    {
+     "id": "C13",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "threshold time before next scheduled dose after which missed dose is to be omitted"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "6",
+       "quote": "From 6 hours prior to the next scheduled dose onwards",
+       "unit": "hours",
+       "number": 6
+      },
+      {
+       "lang": "pt",
+       "slot": "s1",
+       "kind": "value",
+       "printed": null,
+       "quote": "",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "6",
+       "quote": "Dans les 6 heures précédant",
+       "unit": "hours",
+       "number": 6
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "6",
+       "quote": "kürzer als 6 Stunden ist",
+       "unit": "hours",
+       "number": 6
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "6",
+       "quote": "A partir de 6 horas antes",
+       "unit": "hours",
+       "number": 6
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C16",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "identifier",
+       "about": "identifier: pharmacokinetic exposure parameter for total dabigatran that was increased"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "fold increase in total dabigatran overall exposure after a single ketoconazole dose"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "fold increase in total dabigatran peak concentration after a single ketoconazole dose"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "word indicating count of the initial ketoconazole oral administration"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "amount of ketoconazole in the initial oral administration"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "fold increase in total dabigatran overall exposure after repeated ketoconazole dosing"
+      },
+      {
+       "id": "s7",
+       "kind": "value",
+       "about": "fold increase in total dabigatran peak concentration after repeated ketoconazole dosing"
+      },
+      {
+       "id": "s8",
+       "kind": "value",
+       "about": "amount of ketoconazole in repeated oral administrations"
+      },
+      {
+       "id": "s9",
+       "kind": "value",
+       "about": "word indicating frequency of repeated ketoconazole administration per day"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "AUC0-∞",
+       "quote": "increased total dabigatran AUC0-∞ and Cmax values",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2.38",
+       "quote": "AUC0-∞ and Cmax values by 2.38-fold and 2.35-fold",
+       "unit": "fold",
+       "number": 2.38
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2.35",
+       "quote": "AUC0-∞ and Cmax values by 2.38-fold and 2.35-fold, respectively",
+       "unit": "fold",
+       "number": 2.35
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "single",
+       "quote": "after a single oral dose of 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "400",
+       "quote": "after a single oral dose of 400 mg",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "2.53",
+       "quote": "and by 2.53-fold and 2.49-fold, respectively",
+       "unit": "fold",
+       "number": 2.53
+      },
+      {
+       "lang": "en",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2.49",
+       "quote": "and by 2.53-fold and 2.49-fold, respectively",
+       "unit": "fold",
+       "number": 2.49
+      },
+      {
+       "lang": "en",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "400",
+       "quote": "after multiple oral dosing of 400 mg ketoconazole once daily",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "en",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "once",
+       "quote": "of 400 mg ketoconazole once daily",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "AUC0-∞",
+       "quote": "die Gesamt- AUC0-∞- und Cmax-Werte",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2,38",
+       "quote": "um das 2,38fache bzw.",
+       "unit": "fold",
+       "number": 2.38
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2,35",
+       "quote": "das 2,35fache erhöht",
+       "unit": "fold",
+       "number": 2.35
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "Einzeldosis",
+       "quote": "einer oralen Einzeldosis von 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "400",
+       "quote": "Einzeldosis von 400 mg Ketoconazol",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "de",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "2,53",
+       "quote": "um das 2,53fache bzw.",
+       "unit": "fold",
+       "number": 2.53
+      },
+      {
+       "lang": "de",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2,49",
+       "quote": "das 2,49fache erhöht",
+       "unit": "fold",
+       "number": 2.49
+      },
+      {
+       "lang": "de",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "400",
+       "quote": "einmal täglich 400 mg Ketoconazol",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "de",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "einmal",
+       "quote": "von einmal täglich 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "ASC0-∞",
+       "quote": "les valeurs totales de l’ASC0-∞ et de la Cmax",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2,38",
+       "quote": "respectivement de 2,38 fois et de 2,35 fois après une dose orale unique",
+       "unit": "fold",
+       "number": 2.38
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2,35",
+       "quote": "respectivement de 2,38 fois et de 2,35 fois après une dose orale unique",
+       "unit": "fold",
+       "number": 2.35
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "unique",
+       "quote": "après une dose orale unique de 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "400",
+       "quote": "après une dose orale unique de 400 mg",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "2,53",
+       "quote": "respectivement de 2,53 fois et 2,49 fois après des doses orales multiples",
+       "unit": "fold",
+       "number": 2.53
+      },
+      {
+       "lang": "fr",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2,49",
+       "quote": "respectivement de 2,53 fois et 2,49 fois après des doses orales multiples",
+       "unit": "fold",
+       "number": 2.49
+      },
+      {
+       "lang": "fr",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "400",
+       "quote": "après des doses orales multiples de 400 mg de kétoconazole",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "fr",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "une fois",
+       "quote": "de 400 mg de kétoconazole, une fois par jour",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "AUC0-∞",
+       "quote": "valores totales del AUC0-∞ y la Cmax",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2,38",
+       "quote": "en 2,38 veces y 2,35 veces",
+       "unit": "fold",
+       "number": 2.38
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2,35",
+       "quote": "en 2,38 veces y 2,35 veces",
+       "unit": "fold",
+       "number": 2.35
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "única",
+       "quote": "una dosis oral única de 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "400",
+       "quote": "dosis oral única de 400 mg",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "es",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "2,53",
+       "quote": "y en 2,53 veces y 2,49 veces",
+       "unit": "fold",
+       "number": 2.53
+      },
+      {
+       "lang": "es",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2,49",
+       "quote": "y en 2,53 veces y 2,49 veces",
+       "unit": "fold",
+       "number": 2.49
+      },
+      {
+       "lang": "es",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "400",
+       "quote": "dosis orales múltiples de 400 mg de ketoconazol",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "es",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "una",
+       "quote": "una vez al día",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "AUC0-∞",
+       "quote": "całkowite wartości AUC0-∞ i Cmax dabigatranu",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "2,38",
+       "quote": "odpowiednio o 2,38 razy i 2,35 razy",
+       "unit": "fold",
+       "number": 2.38
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "2,35",
+       "quote": "Cmax dabigatranu odpowiednio o 2,38 razy i 2,35 razy",
+       "unit": "fold",
+       "number": 2.35
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "jednorazowej",
+       "quote": "po podaniu doustnej jednorazowej dawki 400 mg",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "400",
+       "quote": "jednorazowej dawki 400 mg",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "pl",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "2,53",
+       "quote": "odpowiednio o 2,53 razy i 2,49 razy",
+       "unit": "fold",
+       "number": 2.53
+      },
+      {
+       "lang": "pl",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "2,49",
+       "quote": "odpowiednio o 2,53 razy i 2,49 razy",
+       "unit": "fold",
+       "number": 2.49
+      },
+      {
+       "lang": "pl",
+       "slot": "s8",
+       "kind": "value",
+       "printed": "400",
+       "quote": "podaniu wielokrotnym 400 mg ketokonazolu",
+       "unit": "mg",
+       "number": 400
+      },
+      {
+       "lang": "pl",
+       "slot": "s9",
+       "kind": "value",
+       "printed": "raz",
+       "quote": "400 mg ketokonazolu raz na dobę",
+       "unit": "",
+       "number": 1
+      }
+     ],
+     "dropped": [],
+     "alarms": [
+      {
+       "slot": "s1",
+       "about": "identifier: pharmacokinetic exposure parameter for total dabigatran that was increased",
+       "majority": "AUC0-∞",
+       "majorityLang": "en",
+       "support": 4,
+       "lang": "fr",
+       "printed": "ASC0-∞",
+       "kind": "outvoted",
+       "challenge": {
+        "explained": true,
+        "reason": "same_value_written_differently",
+        "quotes": [
+         "ASC0-∞",
+         "AUC0-∞"
+        ]
+       },
+       "kept": false
+      }
+     ],
+     "unclear": []
+    }
+   ],
+   "findings": [],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  },
+  {
+   "id": "cialis",
+   "name": "Cialis",
+   "what": "an erectile dysfunction medicine",
+   "languages": [
+    "de",
+    "en",
+    "es",
+    "fr",
+    "pl"
+   ],
+   "passages": [
+    {
+     "id": "C12",
+     "medicine": "cialis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        5
+       ],
+       "text": "A selective inhibitor of CYP3A4, ketoconazole (200 mg daily), increased tadalafil (10 mg) exposure (AUC) 2-fold and Cmax by 15 AUC and Cmax values for tadalafil alone."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        6
+       ],
+       "text": "Ein selektiver CYP3A4-Inhibitor, Ketoconazol (200 mg täglich), erhöhte die AUC von Tadalafil (10 mg) auf das Doppelte und cmax um 15 % im Vergleich zu den AUC- und cmax -Werten bei alleiniger Gabe von Tadalafil."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        6
+       ],
+       "text": "En présence d’un inhibiteur sélectif du CYP3A4, le kétoconazole (200 mg par jour), l’exposition (AUC) au tadalafil (10 mg) est multipliée par 2 et la Cmax majorée de 15 % par rapport aux valeurs de l’AUC et de la Cmax observées sous tadalafil seul."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        6
+       ],
+       "text": "Cuando se administraron 200 mg diarios de ketoconazol, un inhibidor selectivo del citocromo CYP3A4, la exposición (AUC) a tadalafilo 10 mg se duplicó y la Cmax aumentó en un 15 %, en relación con los valores de AUC y Cmax para tadalafilo solo."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        6
+       ],
+       "text": "Selektywny inhibitor izoenzymu CYP3A4 – ketokonazol (w dawce 200 mg na dobę) zwiększał ekspozycję (AUC) na tadalafil (10 mg) dwukrotnie, a Cmax tadalafilu o 15% w porównaniu z wartością AUC i Cmax po podaniu samego tadalafilu w dawce 10 mg."
+      }
+     ],
+     "section": "4.5"
+    },
+    {
+     "id": "C20",
+     "medicine": "cialis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        10
+       ],
+       "text": "Facial oedema2, Sudden cardiac death1, 2"
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        10
+       ],
+       "text": "Œdème facial2, Mort subite d’origine cardiaque 1,2"
+      },
+      {
+       "lang": "de",
+       "pages": [
+        11
+       ],
+       "text": "Gesichtsödem2, plötzlicher Herztod1, 2"
+      },
+      {
+       "lang": "es",
+       "pages": [
+        10
+       ],
+       "text": "Edema facial2, Muerte cardiaca súbita1, 2"
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        11
+       ],
+       "text": "Obrzęk twarzy2, Nagłe zgony sercowe1, 2"
+      }
+     ],
+     "section": "4.8"
+    },
+    {
+     "id": "C22",
+     "medicine": "cialis",
+     "passages": [
+      {
+       "lang": "en",
+       "pages": [
+        11
+       ],
+       "text": "Tadalafil at doses of 2.5, 5, and 10 mg taken once a day was initially evaluated in 3 clinical studies involving 853 patients of various ages (range 21-82 years) and ethnicities, with erectile dysfunction of various severities (mild, moderate, severe) and etiologies."
+      },
+      {
+       "lang": "fr",
+       "pages": [
+        12
+       ],
+       "text": "Le tadalafil a initialement été évalué au cours de trois essais cliniques aux doses de 2,5, 5 et 10 mg en prise quotidienne, chez 853 patients atteints de dysfonction érectile de sévérité légère, modérée ou sévère, d’étiologies variées, d’âges (extrêmes 21-82 ans) et d’origines ethniques différents."
+      },
+      {
+       "lang": "de",
+       "pages": [
+        13
+       ],
+       "text": "Die einmal tägliche Einnahme von Tadalafil wurde anfänglich in 3 klinischen Studien in den Dosierungen 2,5 mg, 5 mg und 10 mg an 853 Patienten untersucht. Die Patienten unterschiedlicher ethnischer Zugehörigkeit im Alter (von 21 – 82 Jahren) litten unter erektiler Dysfunktion unterschiedlicher Ätiologie und Ausprägung (leicht, mäßig, schwer)."
+      },
+      {
+       "lang": "es",
+       "pages": [
+        12
+       ],
+       "text": "La administración diaria de dosis de 2,5; 5 y 10 mg de tadalafilo fue inicialmente evaluada en 3 ensayos clínicos en los que se incluyeron un total de 853 pacientes con diferentes edades (rango 21-82 años) y razas, disfunción eréctil de diferentes grados de gravedad (leve, moderada, grave) y etiologías."
+      },
+      {
+       "lang": "pl",
+       "pages": [
+        13
+       ],
+       "text": "Tadalafil w dawkach 2,5 mg, 5 mg i 10 mg stosowany raz na dobę został wstępnie oceniony w 3 badaniach klinicznych, w których uczestniczyło 853 pacjentów w różnym wieku (od 21 do 82 lat), zróżnicowanych etnicznie, z zaburzeniami erekcji o różnym nasileniu (łagodnym, umiarkowanym, ciężkim) i o różnej etiologii."
+      }
+     ],
+     "section": "5.1"
+    }
+   ],
+   "results": [
+    {
+     "id": "C12",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "identifier",
+       "about": "identifier: enzyme selectively inhibited by ketoconazole"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "daily dose of ketoconazole"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "dose of tadalafil whose exposure was increased"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "factor of increase in exposure"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "increase in maximum concentration relative to tadalafil alone"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "A selective inhibitor of CYP3A4, ketoconazole",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "200",
+       "quote": "ketoconazole (200 mg daily)",
+       "unit": "mg",
+       "number": 200
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "tadalafil (10 mg) exposure",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "exposure (AUC) 2-fold",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "15",
+       "quote": "and Cmax by 15 AUC",
+       "unit": "",
+       "number": 15
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "Ein selektiver CYP3A4-Inhibitor",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "200",
+       "quote": "Ketoconazol (200 mg täglich)",
+       "unit": "mg",
+       "number": 200
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "AUC von Tadalafil (10 mg)",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "Doppelte",
+       "quote": "auf das Doppelte",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "15",
+       "quote": "cmax um 15 %",
+       "unit": "%",
+       "number": 15
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "inhibiteur sélectif du CYP3A4",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "200",
+       "quote": "kétoconazole (200 mg par jour)",
+       "unit": "mg",
+       "number": 200
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "tadalafil (10 mg)",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "2",
+       "quote": "est multipliée par 2",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "15",
+       "quote": "Cmax majorée de 15 %",
+       "unit": "%",
+       "number": 15
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "inhibidor selectivo del citocromo CYP3A4",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "200",
+       "quote": "200 mg diarios",
+       "unit": "mg",
+       "number": 200
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "a tadalafilo 10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "duplicó",
+       "quote": "se duplicó",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "15",
+       "quote": "Cmax aumentó en un 15 %",
+       "unit": "%",
+       "number": 15
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "identifier",
+       "printed": "CYP3A4",
+       "quote": "Selektywny inhibitor izoenzymu CYP3A4 – ketokonazol",
+       "unit": "",
+       "number": null
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "200",
+       "quote": "ketokonazol (w dawce 200 mg na dobę)",
+       "unit": "mg",
+       "number": 200
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "ekspozycję (AUC) na tadalafil (10 mg) dwukrotnie",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "dwukrotnie",
+       "quote": "na tadalafil (10 mg) dwukrotnie",
+       "unit": "fold",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "15",
+       "quote": "a Cmax tadalafilu o 15% w porównaniu",
+       "unit": "%",
+       "number": 15
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C20",
+     "status": "cannot-tell",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "reference",
+       "about": "footnote marker attached to facial oedema term"
+      },
+      {
+       "id": "s2",
+       "kind": "reference",
+       "about": "initial footnote marker attached to sudden cardiac death term"
+      },
+      {
+       "id": "s3",
+       "kind": "reference",
+       "about": "subsequent footnote marker after comma following sudden cardiac death term"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Facial oedema2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "1",
+       "quote": "Sudden cardiac death1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Sudden cardiac death1, 2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Œdème facial2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Gesichtsödem2,",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "1",
+       "quote": "Herztod1,",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Herztod1, 2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Edema facial2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "1",
+       "quote": "Muerte cardiaca súbita1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Muerte cardiaca súbita1, 2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Obrzęk twarzy2",
+       "unit": "",
+       "number": 2
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "1",
+       "quote": "Nagłe zgony sercowe1",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Nagłe zgony sercowe1, 2",
+       "unit": "",
+       "number": 2
+      }
+     ],
+     "dropped": [
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "reference",
+       "printed": "1",
+       "quote": "Mort subite d’origine cardiaque 1,2",
+       "unit": "",
+       "number": 1
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "reference",
+       "printed": "2",
+       "quote": "Mort subite d’origine cardiaque 1,2",
+       "unit": "",
+       "number": 2
+      }
+     ],
+     "alarms": [],
+     "unclear": []
+    },
+    {
+     "id": "C22",
+     "status": "none",
+     "slots": [
+      {
+       "id": "s1",
+       "kind": "value",
+       "about": "first listed once-daily tadalafil dose evaluated"
+      },
+      {
+       "id": "s2",
+       "kind": "value",
+       "about": "second listed once-daily tadalafil dose evaluated"
+      },
+      {
+       "id": "s3",
+       "kind": "value",
+       "about": "third listed once-daily tadalafil dose evaluated"
+      },
+      {
+       "id": "s4",
+       "kind": "value",
+       "about": "count of clinical studies initially evaluating once-daily dosing"
+      },
+      {
+       "id": "s5",
+       "kind": "value",
+       "about": "count of patients involved in those clinical studies"
+      },
+      {
+       "id": "s6",
+       "kind": "value",
+       "about": "lower end of age range of patients involved"
+      },
+      {
+       "id": "s7",
+       "kind": "value",
+       "about": "upper end of age range of patients involved"
+      }
+     ],
+     "readings": [
+      {
+       "lang": "en",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2.5",
+       "quote": "doses of 2.5, 5, and 10 mg",
+       "unit": "mg",
+       "number": 2.5
+      },
+      {
+       "lang": "en",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "doses of 2.5, 5, and 10 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "en",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "doses of 2.5, 5, and 10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "en",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "3",
+       "quote": "evaluated in 3 clinical studies",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "en",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "853",
+       "quote": "involving 853 patients",
+       "unit": "",
+       "number": 853
+      },
+      {
+       "lang": "en",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "21",
+       "quote": "range 21-82 years",
+       "unit": "years",
+       "number": 21
+      },
+      {
+       "lang": "en",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "82",
+       "quote": "range 21-82 years",
+       "unit": "years",
+       "number": 82
+      },
+      {
+       "lang": "fr",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2,5",
+       "quote": "aux doses de 2,5, 5 et 10 mg",
+       "unit": "mg",
+       "number": 2.5
+      },
+      {
+       "lang": "fr",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "aux doses de 2,5, 5 et 10 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "fr",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "aux doses de 2,5, 5 et 10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "fr",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "trois",
+       "quote": "trois essais cliniques",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "fr",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "853",
+       "quote": "chez 853 patients",
+       "unit": "",
+       "number": 853
+      },
+      {
+       "lang": "fr",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "21",
+       "quote": "extrêmes 21-82 ans",
+       "unit": "",
+       "number": 21
+      },
+      {
+       "lang": "fr",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "82",
+       "quote": "extrêmes 21-82 ans",
+       "unit": "",
+       "number": 82
+      },
+      {
+       "lang": "de",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2,5",
+       "quote": "in den Dosierungen 2,5 mg, 5 mg und 10 mg",
+       "unit": "mg",
+       "number": 2.5
+      },
+      {
+       "lang": "de",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "in den Dosierungen 2,5 mg, 5 mg und 10 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "de",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "in den Dosierungen 2,5 mg, 5 mg und 10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "de",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "3",
+       "quote": "in 3 klinischen Studien",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "de",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "853",
+       "quote": "an 853 Patienten",
+       "unit": "",
+       "number": 853
+      },
+      {
+       "lang": "de",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "21",
+       "quote": "im Alter (von 21 – 82 Jahren)",
+       "unit": "",
+       "number": 21
+      },
+      {
+       "lang": "de",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "82",
+       "quote": "im Alter (von 21 – 82 Jahren)",
+       "unit": "",
+       "number": 82
+      },
+      {
+       "lang": "es",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2,5",
+       "quote": "dosis de 2,5; 5 y 10 mg",
+       "unit": "mg",
+       "number": 2.5
+      },
+      {
+       "lang": "es",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "dosis de 2,5; 5 y 10 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "es",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "dosis de 2,5; 5 y 10 mg",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "es",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "3",
+       "quote": "evaluada en 3 ensayos clínicos",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "es",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "853",
+       "quote": "un total de 853 pacientes",
+       "unit": "",
+       "number": 853
+      },
+      {
+       "lang": "es",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "21",
+       "quote": "(rango 21-82 años)",
+       "unit": "years",
+       "number": 21
+      },
+      {
+       "lang": "es",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "82",
+       "quote": "(rango 21-82 años)",
+       "unit": "years",
+       "number": 82
+      },
+      {
+       "lang": "pl",
+       "slot": "s1",
+       "kind": "value",
+       "printed": "2,5",
+       "quote": "w dawkach 2,5 mg",
+       "unit": "mg",
+       "number": 2.5
+      },
+      {
+       "lang": "pl",
+       "slot": "s2",
+       "kind": "value",
+       "printed": "5",
+       "quote": "2,5 mg, 5 mg i 10 mg",
+       "unit": "mg",
+       "number": 5
+      },
+      {
+       "lang": "pl",
+       "slot": "s3",
+       "kind": "value",
+       "printed": "10",
+       "quote": "5 mg i 10 mg stosowany",
+       "unit": "mg",
+       "number": 10
+      },
+      {
+       "lang": "pl",
+       "slot": "s4",
+       "kind": "value",
+       "printed": "3",
+       "quote": "wstępnie oceniony w 3 badaniach klinicznych",
+       "unit": "",
+       "number": 3
+      },
+      {
+       "lang": "pl",
+       "slot": "s5",
+       "kind": "value",
+       "printed": "853",
+       "quote": "uczestniczyło 853 pacjentów",
+       "unit": "",
+       "number": 853
+      },
+      {
+       "lang": "pl",
+       "slot": "s6",
+       "kind": "value",
+       "printed": "21",
+       "quote": "(od 21 do 82 lat)",
+       "unit": "",
+       "number": 21
+      },
+      {
+       "lang": "pl",
+       "slot": "s7",
+       "kind": "value",
+       "printed": "82",
+       "quote": "(od 21 do 82 lat)",
+       "unit": "",
+       "number": 82
+      }
+     ],
+     "dropped": [],
+     "alarms": [],
+     "unclear": []
+    }
+   ],
+   "findings": [],
+   "checkedAt": "2026-12-25",
+   "pdf": {}
+  }
+ ]
+}

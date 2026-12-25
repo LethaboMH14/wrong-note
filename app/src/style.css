@@ -1,0 +1,17 @@
+/* Only the characters the seven languages need. Bodoni's small-size cut is fixed inside the file, so 5,7 keeps the tail of its comma at any size, here and in a canvas. */
+@font-face { font-family: 'Leaf'; src: url('/fonts/SofiaSansExtraCondensed.woff2') format('woff2'); font-weight: 400 720; font-display: swap; }
+@font-face { font-family: 'Num'; src: url('/fonts/BodoniModa.woff2') format('woff2'); font-weight: 400 700; font-display: swap; }
+:root {
+  --ink: #1d1a16; --bone: #efeae2; --paper: #fbf9f5; --glass: #f1ebdf; --night: #0d0401;
+  /* Orange means: our software found a mismatch. --wrong is for print of 24px and up, --wrong-text for anything smaller, --glow for light only. */
+  --wrong: #d9480a; --wrong-text: #a83605; --glow: #e56c11; --glow-shade: #ce570c; --glow-hot: #fee592;
+  --out: cubic-bezier(.23, 1, .32, 1); --move: cubic-bezier(.77, 0, .175, 1); --drawer: cubic-bezier(.32, .72, 0, 1);
+  /* Left edge of the words, set per screen by main.css. */
+  --edge: clamp(20px, 7.8vw, 150px);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bone); color: var(--ink); font: 450 22px/1.25 Leaf, 'Arial Narrow', sans-serif; }
+/* The small-size cut keeps the tail of the comma. Without it 5,7 reads as 5.7. */
+h1, h2, .num { font-family: Num, Georgia, serif; font-variation-settings: 'opsz' 11; font-weight: 560; letter-spacing: -.02em; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }

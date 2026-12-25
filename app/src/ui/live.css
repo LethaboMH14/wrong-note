@@ -1,0 +1,610 @@
+.wn-live {
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: minmax(300px, 400px) minmax(0, 1fr);
+  gap: 72px;
+  padding: 40px clamp(20px, 5vw, 88px) 88px;
+  background: var(--paper) url('/img/paper.jpg') center / cover fixed;
+}
+.wn-live header {
+  position: sticky;
+  top: 40px;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.wn-live h1 {
+  font-size: clamp(44px, 5vw, 76px);
+  line-height: 1;
+  margin: 28px 0 32px;
+  text-wrap: balance;
+}
+.wn-live h2 {
+  font-size: clamp(34px, 3.6vw, 56px);
+  line-height: 1.05;
+  margin: 0 0 20px;
+  text-wrap: balance;
+  outline-offset: 8px;
+}
+.wn-live h2:focus {
+  outline: none;
+}
+.wn-live label {
+  font-weight: 600;
+  margin: 0 0 4px;
+}
+.wn-live select {
+  width: 100%;
+  min-height: 48px;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid var(--ink);
+  border-radius: 0;
+  margin-bottom: 22px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.wn-live .go {
+  min-height: 60px;
+  padding: 0 30px;
+  font-size: 26px;
+  font-weight: 600;
+  background: var(--ink);
+  color: var(--paper);
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+}
+.wn-live .go:hover {
+  background: #3a342c;
+}
+.wn-live .text {
+  min-height: 44px;
+  padding: 0;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+.wn-live .small,
+.wn-live .note {
+  font-size: 20px;
+}
+.wn-live .out {
+  max-width: 980px;
+  padding-top: 72px;
+  min-width: 0;
+}
+.wn-live .lead {
+  font-size: 26px;
+  margin: 0 0 28px;
+  max-width: 34em;
+}
+.wn-live .time {
+  font-size: 32px;
+}
+.wn-live ul,
+.wn-live ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wn-live .texts li {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  padding: 16px 0;
+  border-top: 1px solid #1d1a1638;
+}
+.wn-live .texts b {
+  font-weight: 600;
+}
+.wn-live .texts p {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  margin: 0;
+  max-width: 62ch;
+  overflow-wrap: anywhere;
+}
+.wn-live .texts .state {
+  font-size: 19px;
+}
+.wn-live .texts [data-state='reading'] p {
+  opacity: 0.55;
+}
+.wn-live .texts p {
+  transition: opacity 0.5s;
+}
+.wn-live .log {
+  font-size: 26px;
+  margin: 0 0 24px;
+}
+.wn-live .log li {
+  padding: 4px 0;
+  animation: wn-in 0.4s both;
+}
+.wn-live .says {
+  font-size: 26px;
+  max-width: 34em;
+  margin: 0 0 14px;
+}
+.wn-live .readings {
+  overflow-x: auto;
+  margin: 32px 0;
+}
+.wn-live table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.wn-live th {
+  text-align: left;
+  font-weight: 500;
+  vertical-align: bottom;
+  padding: 10px 14px 10px 0;
+}
+.wn-live tbody tr {
+  border-top: 1px solid #1d1a1638;
+}
+.wn-live tbody th {
+  min-width: 200px;
+  max-width: 320px;
+  font-weight: 400;
+  line-height: 1.15;
+  vertical-align: middle;
+}
+.wn-live td {
+  font-size: 28px;
+  padding: 8px 16px 8px 0;
+  white-space: nowrap;
+}
+.wn-live td.odd {
+  color: var(--wrong);
+  font-size: 36px;
+}
+.wn-live td small {
+  display: block;
+  font:
+    600 19px/1 Leaf,
+    sans-serif;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+.wn-live summary {
+  min-height: 44px;
+  padding: 8px 0;
+  cursor: pointer;
+  font-weight: 600;
+}
+.wn-live .note {
+  max-width: 44em;
+  border-top: 2px solid var(--ink);
+  padding-top: 14px;
+}
+.wn-live .sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+@keyframes wn-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@media (max-width: 860px) {
+  .wn-live {
+    display: block;
+    padding: 20px 20px 64px;
+  }
+  .wn-live header {
+    position: static;
+  }
+  .wn-live h1 {
+    margin: 16px 0 22px;
+  }
+  .wn-live .out {
+    padding-top: 40px;
+  }
+  .wn-live .texts li {
+    display: block;
+  }
+  .wn-live .texts .state {
+    margin-left: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wn-live *,
+  .wn-live {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+.wn-live {
+  background: var(--bone) url(/img/table-wide.webp) top center/100% 100% no-repeat;
+  padding: 96px var(--edge) 80px;
+  gap: 5vw;
+  grid-template-columns: minmax(260px, 28vw) minmax(0, 1fr);
+}
+.wn-live header {
+  position: static;
+  display: block;
+  min-width: 0;
+}
+.wn-live h1 {
+  margin: 10px 0 22px;
+  letter-spacing: -0.045em;
+}
+.wn-live .choices {
+  width: 100%;
+  margin-top: 18px;
+}
+.wn-live .choices label {
+  display: block;
+}
+.wn-live :is(input, select) {
+  display: block;
+  max-width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.wn-live .go {
+  margin: 0 20px 8px 0;
+}
+.wn-live button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+.wn-live .wn-sound {
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+  font-size: 20px;
+}
+.wn-live .out {
+  position: relative;
+  isolation: isolate;
+  align-self: start;
+  padding: clamp(18px, 3.3vw, 56px);
+  box-shadow: 0 10px 22px #24130023;
+  background: var(--paper) url(/img/vellum.webp) center/cover;
+  overflow-wrap: anywhere;
+}
+.wn-live .out:before {
+  content: '';
+  position: absolute;
+  inset: -6px 6px 7px -10px;
+  transform: rotate(-1.8deg);
+  background: #fffdf586;
+  box-shadow: 1px 4px 10px #24130027;
+  z-index: -1;
+  pointer-events: none;
+}
+.wn-live .out > .text {
+  margin-bottom: 24px;
+}
+.wn-live .texts li {
+  display: block;
+  position: relative;
+}
+.wn-live .texts b {
+  font:
+    560 26px Num,
+    serif;
+}
+.wn-live .texts p {
+  margin-top: 8px;
+}
+.wn-live .texts .state {
+  margin-left: 12px;
+}
+.wn-live .texts [data-state='reading'] {
+  background: radial-gradient(ellipse at top left, #ffecb5, transparent 76%);
+}
+.wn-live .texts [data-state='reading'] p {
+  opacity: 1;
+}
+.wn-live .verdict > strong {
+  display: block;
+  margin-bottom: 20px;
+}
+.wn-live .uploads {
+  margin-top: 22px;
+  border: 1px dashed;
+  padding: 12px;
+}
+.wn-live input[type='file'] {
+  font: inherit;
+  width: 100%;
+  margin-top: 8px;
+}
+.wn-live input::file-selector-button {
+  font: inherit;
+  cursor: pointer;
+  min-height: 44px;
+}
+.wn-live .uploads p {
+  font-size: 19px;
+}
+.wn-live .note {
+  font-weight: 540;
+}
+.wn-live .readings {
+  max-width: 100%;
+}
+.wn-live .lead {
+  font:
+    550 clamp(23px, 2.4vw, 36px)/1.12 Num,
+    serif;
+}
+@media (max-width: 860px) {
+  .wn-live {
+    background: var(--bone);
+    padding: 62px 22px 50px;
+  }
+  .wn-live .out {
+    margin-top: 28px;
+  }
+  .wn-live .readings td {
+    font-size: 22px;
+  }
+  .wn-live tbody th {
+    min-width: 105px;
+  }
+  .wn-live .small {
+    font-size: 18px;
+  }
+  .wn-live .texts p {
+    font-size: 20px;
+  }
+}
+/* The proof sheet stays flat so its columns and focus rings stay aligned. */
+.wn-live {
+  padding-top: 96px;
+  background-size: 100% 100%;
+  background-color: #ede7db;
+}
+.wn-live nav,
+.wn-live .links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+.wn-live a {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+  min-height: 44px;
+  text-underline-offset: 5px;
+  font-weight: 600;
+}
+.wn-live .links {
+  font:
+    600 16px/1.35 system-ui,
+    sans-serif;
+}
+.wn-live .out {
+  width: 100%;
+  padding: clamp(18px, 2.6vw, 42px);
+}
+.wn-live .out:before {
+  transform: rotate(-0.55deg);
+  inset: -6px 4px 10px -6px;
+}
+.wn-live .folio {
+  font:
+    650 14px/1.4 system-ui,
+    sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin: 0 0 14px;
+}
+.wn-live .texts p,
+.wn-live blockquote,
+.wn-live .files {
+  font:
+    17px/1.55 system-ui,
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.wn-live .files li {
+  border-top: 1px solid #776c5e;
+  padding: 8px 0;
+}
+.wn-live .languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  border: none;
+  padding: 0;
+  margin: 0 0 16px;
+}
+.wn-live .languages label {
+  display: flex;
+  align-items: center;
+  margin: 0;
+  gap: 6px;
+  cursor: pointer;
+  font-weight: 470;
+  min-height: 44px;
+}
+.wn-live .languages input {
+  accent-color: var(--ink);
+  min-height: 0;
+  width: 19px;
+  height: 19px;
+  margin: 0;
+}
+.wn-live .choices select {
+  margin-bottom: 12px;
+}
+.wn-live .matrix {
+  margin: 22px 0;
+  border-block: 2px solid;
+  padding: 0 0 6px;
+}
+.wn-live .readings {
+  margin: 0;
+  scroll-padding-left: 145px;
+}
+.wn-live table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.wn-live table :is(td, th) {
+  padding: 4px;
+  border-top: 1px solid #1d1a1640;
+  vertical-align: middle;
+  text-align: left;
+}
+.wn-live tr th:first-child {
+  min-width: 110px;
+  max-width: 200px;
+  width: 24%;
+  position: sticky;
+  left: 0;
+  background: #faf7ef;
+  z-index: 1;
+  font-size: 20px;
+}
+.wn-live th small {
+  display: block;
+  font-weight: 650;
+}
+.wn-live .readings button {
+  font-size: clamp(21px, 1.7vw, 29px);
+  cursor: pointer;
+  border: none;
+  background: none;
+  min-height: 52px;
+  min-width: 52px;
+  padding: 6px;
+  text-align: left;
+  white-space: normal;
+}
+.wn-live .readings button:hover,
+.wn-live .readings button:focus-visible {
+  background: #fee592;
+  outline-offset: -3px;
+}
+.wn-live .readings .odd {
+  color: var(--wrong-text);
+  background: #fbe6d8;
+}
+.wn-live .readings small {
+  white-space: normal;
+}
+.wn-live .readings small.unit {
+  display: inline;
+  margin-left: 2px;
+  font-size: 17px;
+}
+.wn-live .verdict > p:not(.says, .note, .folio) {
+  margin: 6px 0;
+}
+.wn-live .verdict > strong {
+  margin-bottom: 12px;
+}
+.wn-live .verdict h2 {
+  font-size: clamp(32px, 3.3vw, 54px);
+}
+.wn-live .readings button span:not(.sr) {
+  white-space: nowrap;
+}
+.wn-live .margin[open] {
+  animation: wn-in 0.18s both;
+}
+.wn-live .out > .text {
+  margin-top: 16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wn-live .margin[open] {
+    animation: none;
+  }
+}
+.wn-live .margin {
+  color: inherit;
+  background: var(--paper) url(/img/vellum.webp) center/cover;
+  width: min(94vw, 650px);
+  border: 0;
+  max-height: 92dvh;
+  padding: clamp(18px, 3vw, 42px);
+  box-shadow: 0 18px 80px #0d04016b;
+  overscroll-behavior: contain;
+}
+.wn-live .margin::backdrop {
+  background: #160e06a6;
+}
+.wn-live .margin .close {
+  float: right;
+  margin-left: 12px;
+}
+.wn-live .margin h2 {
+  font-size: clamp(27px, 3vw, 38px);
+  clear: both;
+}
+.wn-live .margin label {
+  display: block;
+}
+.wn-live .margin blockquote {
+  margin: 12px 0;
+  border-left: 3px solid;
+  padding-left: 16px;
+}
+.wn-live mark {
+  background: #fee592;
+  color: inherit;
+}
+.wn-live .margin form {
+  border-top: 1px solid;
+  padding-top: 18px;
+}
+.wn-live textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font: 16px/1.45 system-ui;
+  color: inherit;
+  background: transparent;
+  border: 1px solid;
+  resize: vertical;
+}
+.wn-live .small {
+  line-height: 1.35;
+}
+.wn-live .matrix > p {
+  margin: 12px 0;
+}
+@media (max-width: 860px) {
+  .wn-live {
+    padding-top: 78px;
+    background: var(--bone);
+  }
+  .wn-live .out {
+    margin-top: 18px;
+  }
+  .wn-live tr th:first-child {
+    min-width: 88px;
+    max-width: 120px;
+    font-size: 18px;
+  }
+  .wn-live .readings {
+    scroll-padding-left: 118px;
+  }
+  .wn-live .matrix > p:after {
+    content: ' Scroll sideways for more.';
+  }
+  .wn-live .go {
+    min-height: 52px;
+  }
+}

@@ -1,0 +1,97 @@
+.wn-paper { position: relative; isolation: isolate; min-height: max(100svh, 600px); overflow: clip; color: var(--ink, #1d1a16); background: #e3e2e0; font: 400 22px/1.22 Leaf, 'Arial Narrow', sans-serif; }
+.wn-paper [hidden] { display: none; }
+.wn-paper p, .wn-paper h2, .wn-paper ul { margin: 0; padding: 0; }
+.wn-paper__wall, .wn-paper__canvas, .wn-paper__rail { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* The photograph. Under it, a plain stand-in of the same brightness, seen only if the picture is missing. */
+.wn-paper__wall { background: linear-gradient(#eeece800 76%, #eeece873 88%), url('/img/room-wide.jpg') 50% 50% / cover no-repeat, linear-gradient(#0000 71%, #b9b7b4 71.2%, #d3d1cd 78%, #dcdad6), linear-gradient(100deg, #efeeec, #dddcdb 60%, #d2d1d1); }
+.wn-paper__canvas { display: block; opacity: 0; transition: opacity .7s; pointer-events: none; }
+.wn-paper[data-gl='on'] .wn-paper__canvas { opacity: 1; }
+
+/* An empty sideways scroller over the room. pan-y stays with the page, so a thumb can still scroll past. */
+.wn-paper__rail { overflow: auto hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; touch-action: pan-x pan-y; cursor: grab; -webkit-tap-highlight-color: transparent; }
+.wn-paper__rail::-webkit-scrollbar { display: none; }
+.wn-paper__rail.is-over { cursor: pointer; }
+.wn-paper__rail.is-loose { scroll-snap-type: none; }
+.wn-paper.is-dragging .wn-paper__rail { cursor: grabbing; }
+.wn-paper__track { display: flex; height: 100%; width: calc(100% + (var(--stops) - 1) * var(--step)); --step: 116px; }
+.wn-paper__stop { flex: none; width: var(--step); scroll-snap-align: start; }
+
+.wn-paper__head, .wn-paper__foot { position: relative; z-index: 2; pointer-events: none; transition: opacity .35s; }
+.wn-paper__head { padding: 22px 52px 0; width: min(640px, 100%); }
+.wn-paper__mark { font: 560 28px/1.2 Num, Georgia, serif; font-variation-settings: 'opsz' 11; letter-spacing: -.01em; }
+.wn-paper__title { margin-top: 12px !important; font: 560 58px/.96 Num, Georgia, serif; font-variation-settings: 'opsz' 11; letter-spacing: -.03em; text-wrap: balance; }
+.wn-paper__line { margin-top: 9px !important; font-size: 23px; line-height: 1.16; max-width: 17em; text-wrap: balance; }
+.wn-paper__note { margin-top: 16px !important; font-weight: 620; }
+
+.wn-paper[data-view='room'] .wn-paper__foot { position: absolute; left: 52px; bottom: 14px; right: 52px; }
+.wn-paper__caption { font-size: 22px; line-height: 1.14; width: min(660px, 100%); }
+.wn-paper__caption .wn-paper__medicine { font-size: 27px; line-height: 1; margin-right: .22em; }
+.wn-paper__caption b { font-weight: 640; }
+.wn-paper__small { font-size: 20px; }
+.wn-paper__medicine { font: 560 44px/1.08 Num, Georgia, serif; font-variation-settings: 'opsz' 11; letter-spacing: -.02em; }
+.wn-paper__says { font-weight: 620; }
+.wn-paper__counts { font-size: 20px; }
+.wn-paper__acts { display: flex; flex-wrap: wrap; gap: 0 26px; margin-top: 2px; pointer-events: auto; width: fit-content; }
+.wn-paper__act { min-height: 44px; padding: 4px 0; border: 0; background: none; font: 460 24px/1 Leaf, 'Arial Narrow', sans-serif; color: inherit; cursor: pointer; text-decoration: underline 1px; text-underline-offset: 8px; }
+.wn-paper__act--main { font-weight: 700; text-decoration-thickness: 3px; }
+.wn-paper__act:hover { text-decoration-thickness: 3px; }
+.wn-paper__act:disabled { opacity: .55; cursor: default; }
+.wn-paper__safety { margin-top: 2px !important; font-size: 18px; line-height: 1.2; }
+@media (min-width: 1100px) { .wn-paper[data-view='room'] .wn-paper__safety { position: absolute; right: 0; bottom: 12px; } }
+.wn-paper.is-pulling .wn-paper__head, .wn-paper.is-pulling .wn-paper__foot { opacity: 0; }
+.wn-paper__ring { position: absolute; z-index: 3; left: 0; top: 0; border: 3px solid var(--ink, #1d1a16); pointer-events: none; }
+
+/* With the room on, the list is still there for keyboards and screen readers. */
+.wn-paper__list { list-style: none; }
+.wn-paper[data-view='room'] .wn-paper__list { position: absolute; top: 45%; left: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* The list: one long sheet of the same paper, standing in the same room. */
+.wn-paper[data-view='list'] { padding-bottom: 40px; }
+.wn-paper[data-view='list'] :is(.wn-paper__canvas, .wn-paper__rail, .wn-paper__caption) { display: none; }
+.wn-paper[data-view='list'] .wn-paper__wall { position: fixed; z-index: -1; }
+.wn-paper[data-view='list'] { display: grid; grid-template-columns: minmax(300px, 34%) minmax(0, 1fr); grid-template-rows: auto 1fr; }
+.wn-paper[data-view='list'] .wn-paper__head { position: sticky; top: 0; grid-column: 1; }
+.wn-paper[data-view='list'] .wn-paper__foot { position: sticky; bottom: 26px; align-self: end; grid-column: 1; padding: 0 40px 0 52px; }
+.wn-paper[data-view='list'] .wn-paper__list { grid-column: 2; grid-row: 1 / span 2; margin: 0 3vw 0 24px; padding: 34px 22px 44px; background: #fbf9f5 url('/img/paper.jpg') 50% 0 / 1024px; background-blend-mode: multiply; box-shadow: 0 1px 2px #1d1a1626, -18px 30px 60px #2b283a38; }
+.wn-paper__item { display: grid; grid-template-columns: minmax(0, 232px) 118px minmax(0, 1fr); gap: 4px 28px; align-items: start; width: 100%; min-height: 64px; padding: 14px 16px; border: 0; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; border-left: 8px solid transparent; }
+.wn-paper__item:hover .wn-paper__medicine { text-decoration: underline 3px; text-underline-offset: 7px; }
+.wn-paper__name, .wn-paper__words { display: flex; flex-direction: column; gap: 2px; }
+.wn-paper__words { padding-top: 8px; text-wrap: pretty; }
+/* The same slip that is pinned to the sheet. */
+.wn-paper__slip { grid-column: 2; position: relative; display: grid; place-items: center; min-height: 84px; padding: 14px 6px 6px; background: #e9dfc6; transform: rotate(-2.4deg); box-shadow: 0 1px 1px #1d1a1633, -5px 9px 14px -4px #2b283a66; font: 560 40px/1 Num, Georgia, serif; font-variation-settings: 'opsz' 11; letter-spacing: -.02em; }
+.wn-paper__slip.is-long { font-size: 16.5px; }
+.wn-paper__slip::before { content: ''; position: absolute; top: 5px; left: 50%; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 38% 32%, #fff3d2, #b48f4e 45%, #6d5330); box-shadow: -1px 3px 3px #1d1a1666; }
+.wn-paper__item[data-state='confirmed'] .wn-paper__slip { background: #fcfbf8; color: #d9480a; }
+.wn-paper__words { grid-column: 3; }
+.wn-paper__item[data-state='confirmed'] { border-left-color: #d9480a; }
+
+@media (max-width: 760px) {
+  .wn-paper__wall { background-image: linear-gradient(#eeece800 74%, #eeece880 84%), url('/img/room-tall.jpg'), linear-gradient(#0000 78%, #b9b7b4 78.2%, #d3d1cd 85%, #dcdad6), linear-gradient(100deg, #efeeec, #dddcdb 60%, #d2d1d1); }
+  .wn-paper__track { --step: 84px; }
+  .wn-paper { font-size: 20px; }
+  .wn-paper__head { padding: 18px 20px 0; }
+  .wn-paper__mark { font-size: 25px; }
+  .wn-paper__title { margin-top: 12px !important; font-size: 42px; }
+  .wn-paper__line { margin-top: 8px !important; font-size: 20px; }
+  .wn-paper[data-view='room'] .wn-paper__foot { left: 20px; right: 20px; bottom: 10px; }
+  .wn-paper__caption { font-size: 20px; }
+  .wn-paper__caption .wn-paper__medicine { font-size: 24px; }
+  .wn-paper__small { font-size: 18px; }
+  .wn-paper__acts { margin-top: 2px; gap: 0 20px; }
+  .wn-paper__act { font-size: 22px; }
+  .wn-paper__safety { margin-top: 0 !important; font-size: 16px; }
+  .wn-paper[data-view='list'] { display: block; }
+  .wn-paper[data-view='list'] :is(.wn-paper__head, .wn-paper__foot) { position: relative; bottom: auto; }
+  .wn-paper[data-view='list'] .wn-paper__foot { padding: 8px 20px 0; }
+  .wn-paper[data-view='list'] .wn-paper__list { margin: 18px 0 0; padding: 12px 4px 20px; }
+  .wn-paper__item { grid-template-columns: 92px minmax(0, 1fr); gap: 4px 18px; padding: 14px 14px; }
+  .wn-paper__name { grid-column: 1 / -1; }
+  .wn-paper__slip { grid-column: 1; margin-top: 10px; font-size: 32px; min-height: 72px; }
+  .wn-paper__slip.is-long { font-size: 15px; }
+  .wn-paper__words { grid-column: 2; }
+  .wn-paper__item[data-state='clear'] .wn-paper__words { grid-column: 1 / -1; padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wn-paper__rail { scroll-behavior: auto; }
+  .wn-paper.is-pulling .wn-paper__canvas { opacity: .25; transition-duration: .22s; }
+}
